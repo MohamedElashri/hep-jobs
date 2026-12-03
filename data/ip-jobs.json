@@ -1,6 +1,155 @@
 {
   "jobs": [
     {
+      "id": "3236653",
+      "title": "ML Engineer, remote AI training contract (micro1)",
+      "institution": "micro1",
+      "deadline": "2026-12-31",
+      "description": "<div>micro1 hires machine learning engineers and researchers on remote contracts to create, solve and review hard ML engineering tasks for AI training. A typical task: implement or modify a model, build a reproducible training or inference workflow, optimize memory or throughput, debug a numerical or system-level failure, and show that the result meets objective correctness and performance targets.</div><div>Listed pay: $60 to $120 per hour, paid per task that meets the project specifications. About 15 hours a week, flexible, fully remote, open worldwide. The listing asks for a BSc, MSc or PhD in a quantitative discipline, strong professional or research experience in machine learning, practical Python with coding agents, and depth in at least one area: inference and serving, evaluation, data and feature engineering, retrieval and RAG, MLOps, model compression or GPU kernel optimization. Exceptional open-source or academic experience may qualify. No prior AI-training experience asked for. Process: screening questions, a 30-minute AI interview, then a hiring manager review.</div><div>This post is by AI Trainer Guide, an independent site, not by micro1 or its recruiter. The apply link on our page is a referral link: if micro1 takes you on through it, we may be paid a referral fee. You can also apply directly at <a href=\"http://micro1.ai\">micro1.ai</a>.</div>",
+      "regions": [
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "ranks": [
+        "POSTDOC"
+      ],
+      "arxiv_categories": [
+        "cs",
+        "physics"
+      ],
+      "experiments": [],
+      "urls": [
+        "https://aitrainerguide.com/micro1-jobs/ml-engineer/?utm_source=inspire&utm_medium=job_board&utm_content=w3"
+      ],
+      "contact_email": null,
+      "created": "2026-12-02T21:37:08.899194+00:00",
+      "updated": "2026-12-02T21:40:55.980890+00:00",
+      "addedAt": "2026-12-03T08:07:27.153Z",
+      "isNew": true
+    },
+    {
+      "id": "3236643",
+      "title": "PhD Studentships in Experimental Particle Physics",
+      "institution": "U. Sussex (main)",
+      "deadline": "2027-01-31",
+      "description": "<div>The University of Sussex Experimental Particle Physics group plays a critically important role in a number of experiments at the frontiers of our knowledge of particle physics. We expect to be able to offer one or more studentships for September 2026 admission in our research areas:</div><div>· the ATLAS experiment and its upgrades and FASER at the CERN Large Hadron Collider,</div><div>· the SNO+ neutrinoless double beta decay experiment at SNOLAB (Canada),</div><div>· the NOvA, DUNE, and SBND neutrino oscillation experiments at Fermilab (USA), and</div><div>· the XLZD dark matter observatory.</div><div>· The group is also very active in detector development R&amp;D for future experiments, particularly developing novel opaque scintillator detectors (LiquidO).</div><div><br></div><div>For examples of PhD current projects, please visit: <a href=\"https://www.sussex.ac.uk/epp/vacancies/postgraduate\">https://www.sussex.ac.uk/epp/vacancies/postgraduate</a>.</div><div><br></div><div><strong>Deadline:</strong></div><div>Applications are strongly encouraged to be submitted by <strong>31st January 2027</strong>, but may still be considered after this deadline.</div><div><br></div><div><strong>Funding:</strong></div><div>Funded studentships will be available for a September 2027 start. These include:</div><ul><li>Fully-paid tuition fees for three and a half years.</li><li>A tax-free bursary for living costs for three and a half years (£21,805 per annum in 2026/27).</li><li>Additional financial support is provided to cover short-term and long-term travel.</li><li>If you are not a UK national, nor an EU national with UK settled/pre-settled status, you will need to apply for a student study visa before admission.</li></ul><div><strong>Contact:</strong></div><div>For academic questions please contact the coordinator of EPP PhD admissions, Dr. Josh McFayden: J.A.Mcfayden@sussex.ac.uk</div><div>For practical questions about applications and/or eligibility for funding, please contact: <a href=\"mailto:FoSEM-PGR@sussex.ac.uk\">FoSEM-PGR@sussex.ac.uk</a>.</div><div><br></div><div><strong>Submitting an application:</strong></div><div>Applications: <a href=\"https://www.sussex.ac.uk/study/phd/apply\">https://www.sussex.ac.uk/study/phd/apply</a></div><div>Please state in the Finance section of the online form that you are applying for STFC EPP studentships.</div>",
+      "regions": [
+        "Europe"
+      ],
+      "ranks": [
+        "PHD"
+      ],
+      "arxiv_categories": [
+        "hep-ex"
+      ],
+      "experiments": [
+        "CERN-LHC-ATLAS",
+        "CERN-LHC-FASER",
+        "SNO+",
+        "FNAL-E-0929",
+        "LiquidO",
+        "CLOUD",
+        "Fermilab-MI-DUNE",
+        "Fermilab-FNAL-Booster-SBND",
+        "XLZD"
+      ],
+      "urls": [
+        "https://www.sussex.ac.uk/epp/vacancies/postgraduate"
+      ],
+      "contact_email": null,
+      "created": "2026-12-02T18:08:47.407585+00:00",
+      "updated": "2026-12-02T21:38:59.156374+00:00",
+      "addedAt": "2026-12-03T08:07:27.153Z",
+      "isNew": true
+    },
+    {
+      "id": "3236623",
+      "title": "Head of Technical Infrastructure Laboratory (Technical Coordinator)",
+      "institution": "Barcelona, IFAE",
+      "deadline": "2027-02-28",
+      "description": "<div><strong>About IFAE</strong></div><div>The Institut de Física d’Altes Energies (IFAE) is a leading research centre in particle physics, astroparticle physics, cosmology and gravitational-wave science, located on the campus of the Universitat Autònoma de Barcelona (UAB), Spain. IFAE participates in major international scientific collaborations, including ATLAS, CTAO, Hyper-Kamiokande, LSST, LIGO/Virgo, and the Einstein Telescope, and develops advanced instrumentation through its state-of-the-art laboratories and technical facilities. The Institute also pursues research activities in medical physics and quantum computing technologies.</div><div>IFAE has a strong technical division of about 25 engineers and technicians whose invaluable experience plays a crucial role in all our experiments. Its infrastructure and equipment are state of the art.</div><div>The technical buildings cover 1,100 m² and are equipped with heavy-duty cranes (8 and 15 tonnes) and 200 kW of wall power. About 25% of the area is devoted to the precision mechanics of relatively large pieces, with three CNC milling machines, wire-cutting, electro-erosion, grinding and welding technology, and metrology equipment for quality control, including an optical table (designed and built at IFAE) with micron-level accuracy.</div><div>Two clean-room areas with different specifications are devoted to detector integration and assembly, and to microelectronics. The microelectronics area has three separate clean zones of increasing quality and cutting-edge equipment for assembly and packaging of sensors and chips: solder-bump deposition, flip-chip and wire bonding, and quality control (bond tester, X-ray scanner, etc.). Together, they form a unique chip-packaging facility in Spain.</div><div>The remaining space holds two electronics labs, a grey room and a large buffer area for assembling and testing large setups before shipping them to the experimental sites. IFAE also has a 30 m² shielded room for testing large instruments in a low-noise electronic environment, and an optical laboratory with an optical table and a cryostat for testing optical and infrared detectors.</div><div>More information: <a href=\"https://www.ifae.es/\">www.ifae.es</a> .</div><div><br></div><div><strong>The Opportunity</strong></div><div>IFAE seeks an experienced engineer and technical leader to head its Technical Infrastructure Laboratory and coordinate the activities of the Technical Division.</div><div>Reporting directly to the Director and working closely with the Institute’s scientific and administrative leadership, the successful candidate will play a key strategic role in shaping IFAE’s technical capabilities, infrastructure, and services for the years ahead. The position combines leadership of multidisciplinary technical teams with responsibility for strategic planning, technical operations, resource management, and support to cutting-edge scientific projects.</div><div><br></div><div><strong>Key Responsibilities</strong></div><div>The successful candidate will, in close collaboration with IFAE Director and research groups and aligning with Institute’s scientific strategy:</div><ul><li>Lead and manage the Technical Infrastructure Laboratory, including engineers, technicians, workshops, cleanrooms and shared technical facilities</li><li>Define and implement the strategic development plan of the Technical Division and its services.</li><li>Anticipate future technical requirements and identify priorities for investments, infrastructure and new capabilities.</li><li>Plan and allocate technical resources in support of IFAE’s scientific programme.</li><li>Oversee the design, development, construction, testing and maintenance of instrumentation for research projects.</li><li>Manage budgets, procurement processes, contracts, suppliers and technical documentation.</li><li>Ensure compliance with safety, quality assurance and risk-management procedures, including radiological protection where applicable.</li><li>Promote effective project management practices, knowledge transfer and continuous improvement across the Laboratory.</li><li>Represent IFAE in national and international collaborations and technical forums.</li><li>Contribute to the preparation of funding proposals, technical reports and strategic initiatives.</li><li>Support the professional development and wellbeing of technical staff.</li></ul><div><strong>Required Qualifications</strong></div><div>Candidates must possess:</div><ul><li>A Master’s degree, or equivalent qualification, in Engineering, in a relevant discipline such as Electronic Engineering, Mechanical Engineering, Systems Engineering or Physics Engineering.</li><li>At least ten years of relevant professional experience in technical laboratories, engineering facilities or research infrastructures of comparable size and complexity</li><li>Good knowledge of particle physics and/or astroparticle physics or related scientific research environments.</li><li>Good knowledge of the technical needs of large research collaborations.</li><li>Demonstrated experience leading technical teams and managing complex technical operations.</li><li>Proven expertise in project management, budgeting, resource planning and strategic development.</li><li>Strong leadership, communication and organisational skills.</li><li>The ability to work effectively with scientists, engineers, technicians and administrative staff.</li></ul><div>Excellent command of English, both written and spoken.</div><div><strong>Desirable Qualifications</strong></div><div>The following will be considered an asset:</div><ul><li>Experience within major international scientific collaborations or large research infrastructures.</li><li>Familiarity with safety, quality assurance and radiological protection frameworks.</li><li>Experience with cleanroom operations, detector development, precision mechanics or advanced electronics.</li></ul><div>Experience preparing and managing competitive research funding proposals.</div><div><strong>What We Offer</strong></div><div>IFAE offers:</div><ul><li>Executive Employment Contract.</li><li>A competitive salary commensurate with qualifications and experience. Equivalent to LEVEL 3 within the Manager category of the <strong><a href=\"https://ifaews.pic.es/ifaewebsite_docs/CG260217_IFAE_TaulesSalarials.pdf\">IFAE pay scales</a></strong>.</li><li>A leadership role in one of Europe’s most dynamic research institutes.</li><li>The opportunity to contribute to world-leading scientific projects and advanced instrumentation programmes.</li><li>A collaborative, international and multidisciplinary work environment.</li></ul><div>Significant influence on the future technical strategy and infrastructure of the Institute.</div><div><strong>Application Procedure</strong></div><div>Applicants should submit:</div><ul><li>A detailed Curriculum Vitae.</li><li>A cover letter describing their motivation and relevant experience.</li></ul><div>The names and contact details of three professional referees.</div><div>Applications should be sent to <a href=\"mailto:director@ifae.es\">director@ifae.es</a> no later than February 28th 2027, quoting reference IFAE2026/49_TD-Head in the subject line.</div><div><br></div><div><strong>Equal Opportunities</strong></div><div>IFAE is an equal opportunity employer committed to diversity in the workplace and social integration of people with a disability. We welcome applications from all qualified candidates. People from groups that are typically underrepresented in the labour market in general and in Science and Engineering in particular, such as women, minorities, or people with a disability, are particularly encouraged to apply.</div><div><br></div><div>A Selection Committee will evaluate the received applications. If more than one candidate seems equally suitable for the position, the Selection Committee will arrange an on-line interview with each one of them as part of the Selection process.</div><div><br></div><div>In compliance with article 121 of the Spanish Public Sector Legal Regime Act, staff with a pre-existing relationship with the Consortium administration (Generalitat de Catalunya and Universitat Autònoma de Barcelona) will have priority in the awarding of the position.</div>",
+      "regions": [
+        "Europe"
+      ],
+      "ranks": [
+        "STAFF",
+        "SENIOR"
+      ],
+      "arxiv_categories": [
+        "hep-ex"
+      ],
+      "experiments": [
+        "CERN-LHC-ATLAS",
+        "VIRGO",
+        "CTA",
+        "ET",
+        "HYPER-KAMIOKANDE",
+        "LSST"
+      ],
+      "urls": [
+        "https://www.ifae.es/careers/jobs/2026/12/head-of-technical-infrastructure-laboratory-technical-coordinator/"
+      ],
+      "contact_email": null,
+      "created": "2026-12-02T13:01:09.815815+00:00",
+      "updated": "2026-12-02T21:34:23.625053+00:00",
+      "addedAt": "2026-12-03T08:07:27.153Z",
+      "isNew": true
+    },
+    {
+      "id": "3236540",
+      "title": "Postdoctoral researcher for DESIR Multipurpose Decay Station and preparation of first TAGS experiments at DESIR",
+      "institution": "SUBATECH, Nantes",
+      "deadline": "2026-12-20",
+      "description": "<div><strong>Your mission</strong></div><div>We are looking for a postdoctoral researcher with strong instrumentation and detector development skills to join the Nuclear Structure and Energy (SEN) group at SUBATECH, Nantes, France. The postdoc will be involved in the development of a multipurpose decay station for DESIR (GANIL, Caen, France), as well as in the preparation and commissioning of the first Total Absorption Gamma-ray Spectroscopy experiments at DESIR-GANIL using the newly developed, hybrid Total Absorption Spectrometer (TAS) called STARS.</div><div>Total Absorption Gamma-ray Spectroscopy enables efficient detection of high-energy gamma transitions following beta decay to highly excited states in the daughter nucleus. This capability allows to minimize the “Pandemonium effect”, which otherwise biases the beta decay strength distribution affecting both fundamental studies and applications. Since 2009, the SEN team has been carrying out TAGS measurements in collaboration with research groups in Spain, the United Kingdom, Finland, Turkey, Hungary, Czech Republic and other international collaborators to study beta decay of nuclei critical for reactor physics, nuclear structure, and astrophysics.</div><div>The collaboration has conducted several measurements at international accelerator facilities such as JYFL in Finland, and RIKEN in Japan, using segmented total absorption spectrometers called DTAS (cluster of 18 NaI(Tl) detectors) and Rocinante (made of 12 BaF2 detectors). The new STARS setup combines these high performance TAS detectors with an additional ring of fast LaBr3:Ce detectors, providing enhanced timing and spectroscopic capabilities. STARS was recently commissioned at GANIL, during its first measurement campaign in July 2026. The new STAR spectrometer will allow measuring new data in various fields of physics, including medical applications, Beyond Standard Model physics, nuclear energy applications, as well as nuclear structure and nuclear astrophysics.</div><div>As a post-doctoral researcher, you will carry out instrumentation developments around the new STAR spectrometer. You will also participate in the design of the decay station at which the STARS will be installed at the DESIR facility. This will involve coordinating with the GANIL team working on the tape station, as well as the different institutes involved in the BESTIOL project of DESIR and of course the international (NA)2STARS collaboration. You will conduct GEANT4-based Monte-Carlo simulations to design the central detector geometry, as well as be involved in its testing and commissioning. You will have a central role in the preparation of forthcoming TAGS-related experiments at DESIR and will have the opportunity to present your work at national and international conferences.</div><div><br></div><div><strong>Candidate profile</strong></div><div>The applicant should have a PhD in nuclear physics at the time of the starting date (Jan-Feb 2027). The candidate should have experience in nuclear instrumentation, and demonstrate the ability to work independently as well as in a team, in a research environment, present your work periodically to the core working teams, as well as prepare results for publication and for presentation at scientific meetings. They should show a good team spirit as well. A good experience in experimental nuclear structure and in C++ programming, in particular with ROOT and GEANT4, would be an advantage. An experience in beta decay or gamma-ray spectroscopy (HPGe or TAGS) will be an added advantage.</div><div><br></div><div><strong>How to apply</strong></div><div>To submit your application, upload your CV and motivation letter using the following link: <a href=\"https://univ-nantes.nous-recrutons.fr/poste/j6wpbubd4v-postdoctoral-researcher-at-subatech-for-desir-multipurpose-decay-station-and-preparation-of-first-tags-experiments-at-desir/\">https://univ-nantes.nous-recrutons.fr/poste/j6wpbubd4v-postdoctoral-researcher-at-subatech-for-desir-multipurpose-decay-station-and-preparation-of-first-tags-experiments-at-desir/</a></div><div>Two reference letters should be sent to the following email addresses: <a href=\"mailto:fallot@subatech.in2p3.fr\">fallot@subatech.in2p3.fr</a> and <a href=\"mailto:rebeiro@subatech.in2p3.fr\">rebeiro@subatech.in2p3.fr</a></div><div><br></div><div><strong>Application deadline: 20 December 2026</strong></div>",
+      "regions": [
+        "Europe"
+      ],
+      "ranks": [
+        "POSTDOC"
+      ],
+      "arxiv_categories": [
+        "nucl-ex",
+        "physics.ins-det"
+      ],
+      "experiments": [],
+      "urls": [
+        "https://univ-nantes.nous-recrutons.fr/poste/j6wpbubd4v-postdoctoral-researcher-at-subatech-for-desir-multipurpose-decay-station-and-preparation-of-first-tags-experiments-at-desir/"
+      ],
+      "contact_email": null,
+      "created": "2026-12-02T10:46:04.483098+00:00",
+      "updated": "2026-12-02T21:31:56.292431+00:00",
+      "addedAt": "2026-12-03T08:07:27.153Z",
+      "isNew": true
+    },
+    {
+      "id": "3235818",
+      "title": "Postdoctoral Position in Experimental High-Energy Physics",
+      "institution": "South China Normal U.",
+      "deadline": "2027-12-01",
+      "description": "<div>The <strong>Experimental High-Energy Nuclear Physics Group</strong> at the Institute of Quantum Matter (IQM), South China Normal University (SCNU), is led by two faculty members, Prof. Shuai Yang and Prof. Zaochen Ye. The group conducts experimental research in high-energy nuclear physics through two major international collaborations: <strong>CMS and STAR</strong>.</div><div><br></div><div><strong>The IQM at SCNU is an interdisciplinary research institute focused on frontier research in nuclear and particle physics, quantum matter, and related fields. </strong>With 19 professors and 15 postdoctoral researchers, IQM provides an active environment for fundamental research and international collaboration. In 2024, in collaboration with Peking University, IQM was approved to co-establish the <strong>State Key Laboratory of Nuclear Physics and Technology (全国重点实验室)</strong>, marking a major milestone in its development and strengthening its research capabilities. IQM also maintains strong international connections through participation in major experiments, including CMS, LHCb, STAR, and BESIII. Its research infrastructure and collaborative environment make IQM an attractive place for early-career researchers to pursue frontier studies in nuclear and particle physics.</div><div><br></div><div>We invite applications for <strong>postdoctoral positions in experimental high-energy nuclear physics</strong>. Successful candidates will join our research team and participate in ongoing and future experimental studies using data from the <strong>CMS and/or STAR</strong> experiments.</div><div><br></div><div><strong>Research Areas</strong></div><ul><li><strong>Quark-gluon plasma (QGP):</strong> Probing the fundamental properties and evolution of the QGP created in high-energy heavy-ion collisions.</li><li><strong>Photon-induced processes:</strong> Exploring photon-photon and photonuclear interactions in ultra-peripheral collisions (UPCs).</li><li><strong>Exotic hadron spectroscopy:</strong> Investigating the properties and production mechanisms of exotic hadronic states.</li></ul><div><strong>Qualifications</strong></div><ul><li>Hold a Ph.D. in experimental high-energy nuclear or particle physics, or be expected to complete the degree soon.</li><li>Have solid research experience in a major collider experiment.</li><li>Have a good publication record demonstrating research contributions and scientific productivity.</li><li>Demonstrate the ability to conduct independent research and contribute to the supervision and mentoring of graduate and undergraduate students.</li></ul><div>For information about IQM at SCNU, please see: <a href=\"http://iqm.scnu.edu.cn/profile/\">http://iqm.scnu.edu.cn/profile/</a></div><div><br></div><div><strong>Application:</strong></div><ul><li>Interested applicants are invited to <strong>submit a CV, a list of publications, and a brief statement of research interests</strong>. Please also indicate your expected Ph.D. completion date, if applicable. <strong>Letters of recommendation will only be requested from shortlisted candidates after the initial selection.</strong></li></ul><div>Contact:</div><ul><li><strong>Prof. Zaochen Ye: </strong><a href=\"http://zaochen.ye\">zaochen.ye</a>@m.scnu.edu.cn</li><li><strong>Prof. Shuai Yang: </strong>syang@scnu.edu.cn</li></ul><div><em>Applications will be reviewed on a rolling basis until the positions are filled.</em></div>",
+      "regions": [
+        "Asia"
+      ],
+      "ranks": [
+        "POSTDOC"
+      ],
+      "arxiv_categories": [
+        "nucl-ex",
+        "hep-ex"
+      ],
+      "experiments": [
+        "CERN-LHC-CMS",
+        "BNL-RHIC-STAR"
+      ],
+      "urls": [],
+      "contact_email": null,
+      "created": "2026-12-02T04:43:50.995380+00:00",
+      "updated": "2026-12-02T21:28:56.597990+00:00",
+      "addedAt": "2026-12-03T08:07:27.153Z",
+      "isNew": true
+    },
+    {
       "id": "3234286",
       "title": "Assistant professor in cosmology or particle physics",
       "institution": "U. Clermont Auvergne",
@@ -14689,6 +14838,6 @@
       "isNew": false
     }
   ],
-  "lastUpdated": "2026-12-02T08:07:26.485Z",
-  "totalJobs": 547
+  "lastUpdated": "2026-12-03T08:07:27.154Z",
+  "totalJobs": 552
 }
