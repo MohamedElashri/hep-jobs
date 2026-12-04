@@ -1,6 +1,33 @@
 {
   "jobs": [
     {
+      "id": "3236658",
+      "title": "Research Associate, Quantum-Assisted Generative Machine Learning",
+      "institution": "Natl. Res. Coun., Ottawa",
+      "deadline": "2026-12-16",
+      "description": "<div><a href=\"https://triumfoffice365.sharepoint.com/:f:/s/AQC-402-02/IgBfb_Q9j2GERYMvI8YMBGCdAcPO6mqgoGUsfB3FYIcYehM\">https://triumfoffice365.sharepoint.com/:f:/s/AQC-402-02/IgBfb_Q9j2GERYMvI8YMBGCdAcPO6mqgoGUsfB3FYIcYehM</a></div><div><br></div><div>We are seeking a Research Associate at the intersection of quantum computing and machine learning. The successful applicant will be employed by the National Research Council (NRC) Canada and stationed at TRIUMF, Canada’s particle accelerator centre in Vancouver, British Columbia.</div><div>The position is part of a collaboration between NRC, TRIUMF, D-Wave Systems, and the Perimeter Institute for Theoretical Physics, which focuses on utilizing quantum computing as an alternative to Monte Carlo simulations of the passage of particles through matter. The successful applicant will lead the development of the core quantum-assisted generative machine learning methodologies, building on the existing QVAE framework and extending it by coupling it to modern encoder and decoder architectures such as transformers and graph neural networks. They will work closely with other Research Associates and team members who adapt these methods to specific applications, including proton radiotherapy in medical physics and calorimeter simulation in high-energy physics.</div><div><br></div><div><strong>Primary responsibilities</strong></div><ul><li>Developing, training and benchmarking quantum-assisted generative machine learning models, including the use of quantum annealing hardware during model training and inference.</li><li>Integrating these methodologies with modern architectures such as transformers and graph neural networks.</li><li>Collaborating with Research Associates and other team members to tailor these methods to specific applications.</li><li>Documenting, publishing and presenting results, and contributing to well-maintained research software.</li></ul><div><strong>Qualifications</strong></div><ul><li>A PhD in a quantitative discipline such as physics, computer science, applied mathematics, or engineering, with a strong research record in machine learning.</li><li>Extensive hands-on experience in machine learning, ideally with generative models (e.g. variational autoencoders, energy-based models, Boltzmann machines), modern architectures such as transformers or graph neural networks, and a deep learning framework such as PyTorch.</li><li>Experience with quantum annealing or quantum computing would be an asset.</li></ul><div><strong>Application details</strong></div><div>Please upload your academic CV and cover letter outlining your interest and vision for the position and relevant experience to</div><div><a href=\"https://triumfoffice365.sharepoint.com/:f:/s/AQC-402-02/IgBfb_Q9j2GERYMvI8YMBGCdAcPO6mqgoGUsfB3FYIcYehM\">https://triumfoffice365.sharepoint.com/:f:/s/AQC-402-02/IgBfb_Q9j2GERYMvI8YMBGCdAcPO6mqgoGUsfB3FYIcYehM</a></div><div><br></div><div>Please arrange at least 3 reference letters to be uploaded to the same site.</div><div>In your cover letter please list contact information for your references. All files uploaded must be in the pdf format. Files uploaded should follow the naming convention below:</div><div>CV.pdf</div><div>cover.pdf</div><div>ref_RefereeLastName.pdf</div><div>Please note that you and your referees will be asked to provide first and last name after the file selection is made. Please ask you referees to provide your first and last name, consistent with what you are providing – so that we can compile your application package.</div><div>Please contact <a href=\"mailto:wfedorko@triumf.ca\">wfedorko@triumf.ca</a> in case of difficulties.</div><div><br></div><div><strong>Equal opportunity</strong></div><div>We are committed to building a diverse and inclusive research community and a welcoming work environment for everyone. We welcome applications from all qualified candidates, regardless of background, and applicants from groups that have historically been underrepresented or marginalised in science are especially encouraged to apply. All qualified applicants will receive full consideration. Preference will be given to Canadian citizens and permanent residents of Canada. Please include citizenship information in your application.</div><div><br></div><div><strong>Compensation</strong></div><div>The pay scale for this position, classified as (AsRO/RCO-2) begins at CAD $83,985. Please consult <a href=\"https://nrc.canada.ca/en/corporate/careers/collective-agreements-compensation-plans/research-officer-research-council-officer-rorco-collective-agreement\">https://nrc.canada.ca/en/corporate/careers/collective-agreements-compensation-plans/research-officer-research-council-officer-rorco-collective-agreement</a></div><div>NRC employees enjoy a wide-range of competitive benefits (see: <a href=\"http://nrc.canada.ca/en/corporate/careers/nrc-advantage\">http://nrc.canada.ca/en/corporate/careers/nrc-advantage</a>) including a robust pension plan, comprehensive health and dental coverage, disability and life insurance, office closure at the end of December, and additional supports to enhance your well-being throughout your career and beyond.</div><div><br></div><div><strong>Application timelines</strong></div><div>The hiring committee is reviewing incoming applications upon receipt. The position will remain open until filled.</div>",
+      "regions": [
+        "North America"
+      ],
+      "ranks": [
+        "POSTDOC"
+      ],
+      "arxiv_categories": [
+        "cs",
+        "stat",
+        "quant-ph",
+        "physics",
+        "hep-ex"
+      ],
+      "experiments": [],
+      "urls": [],
+      "contact_email": null,
+      "created": "2026-12-02T23:41:06.969885+00:00",
+      "updated": "2026-12-03T21:21:49.207726+00:00",
+      "addedAt": "2026-12-04T08:05:32.994Z",
+      "isNew": true
+    },
+    {
       "id": "3236653",
       "title": "ML Engineer, remote AI training contract (micro1)",
       "institution": "micro1",
@@ -26,7 +53,7 @@
       "created": "2026-12-02T21:37:08.899194+00:00",
       "updated": "2026-12-02T21:40:55.980890+00:00",
       "addedAt": "2026-12-03T08:07:27.153Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3236643",
@@ -61,7 +88,7 @@
       "created": "2026-12-02T18:08:47.407585+00:00",
       "updated": "2026-12-02T21:38:59.156374+00:00",
       "addedAt": "2026-12-03T08:07:27.153Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3236623",
@@ -94,7 +121,7 @@
       "created": "2026-12-02T13:01:09.815815+00:00",
       "updated": "2026-12-02T21:34:23.625053+00:00",
       "addedAt": "2026-12-03T08:07:27.153Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3236540",
@@ -120,7 +147,7 @@
       "created": "2026-12-02T10:46:04.483098+00:00",
       "updated": "2026-12-02T21:31:56.292431+00:00",
       "addedAt": "2026-12-03T08:07:27.153Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3235818",
@@ -147,7 +174,7 @@
       "created": "2026-12-02T04:43:50.995380+00:00",
       "updated": "2026-12-02T21:28:56.597990+00:00",
       "addedAt": "2026-12-03T08:07:27.153Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3234286",
@@ -14838,6 +14865,6 @@
       "isNew": false
     }
   ],
-  "lastUpdated": "2026-12-03T08:07:27.154Z",
-  "totalJobs": 552
+  "lastUpdated": "2026-12-04T08:05:32.996Z",
+  "totalJobs": 553
 }
