@@ -1,6 +1,147 @@
 {
   "jobs": [
     {
+      "id": "3239392",
+      "title": "Data Scientist, remote AI evaluation contract",
+      "institution": "micro1",
+      "deadline": "2027-01-31",
+      "description": "<div>micro1 hires experienced data scientists, applied scientists and analytics professionals on remote contracts to review documents, spreadsheets and slide decks produced by AI. The work is to check whether the analytical methods fit the question, whether the results are read correctly and whether the deliverable meets the standard a client would expect, then to write clear, actionable feedback.</div><div>Listed pay: $240 to $280 per hour as a remote contractor; weekly hours are not stated. The listing asks for at least 3 years of full-time professional experience in the past 5 years, strong written English, experience producing or reviewing complex client-facing deliverables, and a background in at least one of A/B testing reports, statistical analysis, forecasting or ML model evaluation. It suits people who have written or reviewed analysis reports and can explain where an analysis goes wrong, including physicists now working in data science. The listing names countries across Asia, Europe, the Americas, the Middle East and Africa.</div><div>This post is by AI Trainer Guide, an independent site, not by micro1 or its recruiter. The apply link on our page is a referral link: if micro1 takes you on through it, we may be paid a referral fee. You can also apply directly at <a href=\"https://www.micro1.ai\">micro1.ai</a>.</div>",
+      "regions": [
+        "North America"
+      ],
+      "ranks": [
+        "OTHER",
+        "POSTDOC"
+      ],
+      "arxiv_categories": [
+        "stat",
+        "hep-ex",
+        "astro-ph",
+        "physics",
+        "cs"
+      ],
+      "experiments": [],
+      "urls": [
+        "https://aitrainerguide.com/micro1-jobs/data-scientist/?utm_source=inspire&utm_medium=job_board&utm_content=w4"
+      ],
+      "contact_email": null,
+      "created": "2026-12-08T20:26:17.235171+00:00",
+      "updated": "2026-12-08T23:18:06.341126+00:00",
+      "addedAt": "2026-12-09T08:07:08.350Z",
+      "isNew": true
+    },
+    {
+      "id": "3239399",
+      "title": "AI Trainer (Engineering Sciences), remote AI training contract",
+      "institution": "micro1",
+      "deadline": "2027-01-31",
+      "description": "<div>micro1 hires computational engineers who have already done paid AI training or model evaluation work to design demanding engineering problems for advanced AI models and to grade the calculations, simulations and designs that come back. Fields range from mechanical and aerospace to civil, chemical, robotics and biomedical engineering. Accelerator, detector and instrumentation engineers who script their own analyses and simulations fit the profile.</div><div>Listed pay: $60 to $120 per hour equivalent, paid per accepted task. 15+ hours a week on a flexible schedule, fully remote, open worldwide. The listing asks for prior paid experience training, evaluating or benchmarking AI systems on engineering or technical tasks, deep expertise in at least one engineering specialization, strong programming (Python strongly preferred) and hands-on computational work in analysis, simulation, optimization, testing or automation with reproducible results. A master's degree, PhD or substantial professional experience is preferred.</div><div>This post is by AI Trainer Guide, an independent site, not by micro1 or its recruiter. The apply link on our page is a referral link: if micro1 takes you on through it, we may be paid a referral fee. You can also apply directly at <a href=\"https://www.micro1.ai\">micro1.ai</a>.</div>",
+      "regions": [
+        "North America"
+      ],
+      "ranks": [
+        "POSTDOC",
+        "OTHER"
+      ],
+      "arxiv_categories": [
+        "physics.acc-ph",
+        "physics.ins-det",
+        "physics",
+        "nucl-ex",
+        "cs"
+      ],
+      "experiments": [],
+      "urls": [
+        "https://aitrainerguide.com/micro1-jobs/ai-trainer-engineering-sciences/?utm_source=inspire&utm_medium=job_board&utm_content=w5"
+      ],
+      "contact_email": null,
+      "created": "2026-12-08T21:34:56.919648+00:00",
+      "updated": "2026-12-08T23:05:25.093348+00:00",
+      "addedAt": "2026-12-09T08:07:08.350Z",
+      "isNew": true
+    },
+    {
+      "id": "3239379",
+      "title": "Assistant Professor in Experimental Particle Physics",
+      "institution": "UC, Santa Cruz (main)",
+      "deadline": "2027-01-18",
+      "description": "<div>The <a href=\"https://physics.ucsc.edu/\">Department of Physics</a> at the University of California, Santa Cruz (UCSC) invites applications for a tenure track position in Experimental Particle Physics at the Assistant Professor level. We seek researchers who address questions in particle physics and/or particle astrophysics, with an explicit track record in, and continuing focus on, instrumentation development.</div><div><br></div><div>Research in particle physics at UCSC is done in the context of the <a href=\"https://scipp.ucsc.edu/\">Santa Cruz Institute for Particle Physics (SCIPP)</a>, an Organized Research Unit that spans academic departments, including <a href=\"https://astronomy.ucsc.edu/\">Astronomy &amp; Astrophysics</a> and <a href=\"https://engineering.ucsc.edu/departments/electrical-and-computer-engineering/\">Electrical and Computer Engineering</a>, in addition to <a href=\"https://physics.ucsc.edu/\">Physics</a>. SCIPP has a long-standing tradition of leadership in particle physics and related fields, with close interplay between theory and experiment, connections to the national laboratories, on-campus instrumentation development in a highly cooperative environment, and opportunities for collaborative research by students at all levels.</div><div><br></div><div>Existing facilities in which UCSC plays major roles include: ATLAS at the LHC (soon to be HL-LHC); the Vera C. Rubin Observatory; DESI; VERITAS, CTAO, and the Fermi Gamma-ray Space Telescope; various orbital and suborbital investigations in x-rays and cosmic rays; and a locally-developed platform for neuroscience using particle physics techniques. SCIPP has a long and successful history developing and applying silicon detectors in new ways, including most recently the pioneering work with low-gain avalanche diodes (LGADs) for simultaneous spatial and high-resolution temporal measurements in a variety of applications. Current opportunities at SCIPP in near-term and mid-term instrumentation include work on detector development for a broad range of applications, from accelerator-based measurements to particle astrophysics and beyond. Ideal candidates will have interest in contributing in one or more of the current areas, with a strong interest in leading in additional, new directions.</div><div><br></div><div>Primary responsibilities include: establishing and maintaining an active, externally funded research program; enthusiastic and effective teaching at all levels (introductory undergraduate, advanced undergraduate, and graduate) using practices that evolve along with the needs of our students; mentoring students and early-career researchers; and service to the university and the broader professional community.</div><div><br></div><div>Physics faculty and SCIPP researchers are collegial, collaborative, and engaged scientists who understand the importance of an intellectual climate in which everyone can thrive, with mutual respect among all faculty, staff, and students, and the multifaceted connections among teaching, mentoring, and research.</div><div><br></div><div>UC Santa Cruz is a <a href=\"https://hsi.ucsc.edu/\">Hispanic-Serving Institution (HSI)</a> and an <a href=\"https://aapirc.ucsc.edu/about/aanapisi/\">Asian American and Native American Pacific Islander-Serving Institution (AANAPISI)</a> with a high proportion of first-generation and low-income students. We welcome candidates who understand the historical barriers that exist in higher education and who can clearly articulate how their teaching, mentoring, creative/professional activity, and service contribute towards building a just scholarly community.</div><div><br></div><div><strong>Initial screening of applicants will be based solely on the <em>research</em> and <em>teaching and mentorship</em> statements. The Search Committee will be referring to <a href=\"https://drive.google.com/file/d/1BIF8fpCIbvOMeeCzDhPIZ9uobQA2GF-I/view?usp=sharing\">this rubric</a> in its initial reviews of these statements.</strong></div><div><br></div>",
+      "regions": [
+        "North America"
+      ],
+      "ranks": [
+        "JUNIOR"
+      ],
+      "arxiv_categories": [
+        "hep-ex"
+      ],
+      "experiments": [],
+      "urls": [
+        "https://recruit.ucsc.edu/JPF02144"
+      ],
+      "contact_email": null,
+      "created": "2026-12-08T18:11:12.023552+00:00",
+      "updated": "2026-12-08T23:01:07.268400+00:00",
+      "addedAt": "2026-12-09T08:07:08.350Z",
+      "isNew": true
+    },
+    {
+      "id": "3239391",
+      "title": "Postdoctoral Scholar Position in Experimental High Energy Physics",
+      "institution": "UC, Irvine (main)",
+      "deadline": "2027-02-28",
+      "description": "<div>The experimental particle physics group at UC Irvine invites applications for a postdoctoral research position on the ATLAS experiment at the CERN Large Hadron Collider.</div><div><br></div><div>The UCI group consists of Profs. Andrew Lankford, Andre Frankenthal, Anyes Taffard and Daniel Whiteson. The group has a strong record in searches for physics beyond the Standard Model (Higgs sector, exotics, SUSY). The group is active in the operation and maintenance of the muon systems (New Small Wheel) and Trigger and Data Acquisition. It is also engaged in the High-Luminosity LHC (HL-LHC) upgrade of the Level-1 muon trigger, which uses the Monitored Drift Tube (MDT) chambers, and of Event Filter tracking (EFTracking). The group develops and applies machine learning (ML) and AI agentic workflows in both analysis and trigger development, and FPGAs, GPUs and heterogeneous computing platforms in the trigger upgrades.</div><div><br></div><div>The researcher is expected to make significant personal contributions to ATLAS physics analyses as well as the group’s HL-LHC trigger upgrade program and will work primarily with Prof. Anyes Taffard. The Level-1 muon trigger system completes production in 2027, followed by installation and commissioning, offering the opportunity to take a leading role in bringing a new trigger system into operation. The researcher will also have the opportunity to develop an independent research program within these activities. The applicant should have, or be about to receive, a Ph.D. in particle physics, and at least two years of active participation in a leading international particle physics experiment. The applicant should have expertise in data analysis techniques and software systems, including ML, used in high-energy physics as well as Unix operating systems, C++ programming language and Python. Location will be at UCI and/or CERN based on needs and mutual agreement.</div><div><br></div><div>Interested candidates should apply online through UC Irvine’s application system, RECRUIT, at: <a href=\"https://recruit.ap.uci.edu/JPF10525\">https://recruit.ap.uci.edu/JPF10525</a></div><div><br></div><div>For general information about this position, please contact Prof. Anyes Taffard, <a href=\"mailto:ataffard@uci.edu\">ataffard@uci.edu</a>.</div><div>Review of applications will begin on December 30, 2026 and will continue until the position is filled.</div>",
+      "regions": [
+        "North America"
+      ],
+      "ranks": [
+        "POSTDOC"
+      ],
+      "arxiv_categories": [
+        "hep-ex"
+      ],
+      "experiments": [
+        "CERN-LHC-ATLAS"
+      ],
+      "urls": [
+        "https://recruit.ap.uci.edu/JPF10525"
+      ],
+      "contact_email": null,
+      "created": "2026-12-08T20:24:46.993404+00:00",
+      "updated": "2026-12-08T23:00:20.468812+00:00",
+      "addedAt": "2026-12-09T08:07:08.350Z",
+      "isNew": true
+    },
+    {
+      "id": "3239400",
+      "title": "Competitive Data Scientist (Kaggle), remote AI training contract (micro1)",
+      "institution": "micro1",
+      "deadline": "2027-01-31",
+      "description": "<div>micro1 hires data scientists with a competition record on Kaggle or similar platforms to build tasks that a merely plausible answer cannot pass. Every task comes with a reproducible environment, a verified reference solution and dependable completion checks. Contributors also run coding agents on their tasks, study where the agents fail and revise the tasks. Physicists who competed in challenges such as the Higgs Boson Machine Learning Challenge or TrackML on Kaggle match the profile.</div><div>Listed pay: $60 to $120 per hour, about 15 hours a week on a flexible schedule, fully remote and global. The listing asks for Expert rank or above on Kaggle or a similar platform (DrivenData, Zindi, AIcrowd, Numerai, <a href=\"http://DataSource.ai\">DataSource.ai</a>, CodaLab or Codabench), strong problem solving with a clear understanding of the methods used, and enough programming to implement and verify your own solutions. Strong Python, including testing and debugging unfamiliar code, is preferred.</div><div>This post is by AI Trainer Guide, an independent site, not by micro1 or its recruiter. The apply link on our page is a referral link: if micro1 takes you on through it, we may be paid a referral fee. You can also apply directly at <a href=\"https://www.micro1.ai\">micro1.ai</a>.</div>",
+      "regions": [
+        "North America"
+      ],
+      "ranks": [
+        "POSTDOC"
+      ],
+      "arxiv_categories": [
+        "stat",
+        "hep-ex",
+        "astro-ph",
+        "cs",
+        "physics"
+      ],
+      "experiments": [],
+      "urls": [
+        "https://aitrainerguide.com/micro1-jobs/competitive-data-scientist-kaggle/?utm_source=inspire&utm_medium=job_board&utm_content=w5"
+      ],
+      "contact_email": null,
+      "created": "2026-12-08T21:35:58.057583+00:00",
+      "updated": "2026-12-08T22:58:24.938248+00:00",
+      "addedAt": "2026-12-09T08:07:08.350Z",
+      "isNew": true
+    },
+    {
       "id": "3238180",
       "title": "Postdoc position in Levitated Quantum Sensing",
       "institution": "University Coll., Cork",
@@ -25,7 +166,7 @@
       "created": "2026-12-07T10:07:54.547716+00:00",
       "updated": "2026-12-07T23:12:31.646055+00:00",
       "addedAt": "2026-12-08T08:05:28.736Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3238182",
@@ -52,7 +193,7 @@
       "created": "2026-12-07T10:47:24.884787+00:00",
       "updated": "2026-12-07T23:09:58.734258+00:00",
       "addedAt": "2026-12-08T08:05:28.736Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3238509",
@@ -79,7 +220,7 @@
       "created": "2026-12-07T15:23:05.163850+00:00",
       "updated": "2026-12-07T23:08:04.589779+00:00",
       "addedAt": "2026-12-08T08:05:28.736Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3238719",
@@ -107,7 +248,7 @@
       "created": "2026-12-07T17:08:41.959823+00:00",
       "updated": "2026-12-07T23:05:55.491926+00:00",
       "addedAt": "2026-12-08T08:05:28.736Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3236658",
@@ -14974,6 +15115,6 @@
       "isNew": false
     }
   ],
-  "lastUpdated": "2026-12-08T08:05:28.739Z",
-  "totalJobs": 557
+  "lastUpdated": "2026-12-09T08:07:08.352Z",
+  "totalJobs": 562
 }
