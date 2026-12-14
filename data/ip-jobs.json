@@ -1,6 +1,137 @@
 {
   "jobs": [
     {
+      "id": "3241354",
+      "title": "PhD positions in LHCb",
+      "institution": "Eotvos U., Dept. Atomic Phys.",
+      "deadline": "2026-12-25",
+      "description": "<div>The LHCb/CODEX-b group at ELTE is inviting applications for PhD in experimental particle physics, via the Stipendium Hungaricum fellowship:</div><div><a href=\"https://stipendiumhungaricum.hu/apply/\">https://stipendiumhungaricum.hu/apply/</a></div><div><br></div><div>We are particularly looking for candidates with expertise/experience in LLM-based HEP analyses and quantum machine learning algorithms for fast calorimeter reconstruction and simulation.</div><div><br></div><div>The Stipendium fellowship is competitive and covers tuition, health insurance, and a salary. Additional salary will be paid from the PI's grant to allow comfortable living in Budapest. Funds are available to access frontier models, GPUs, as well travel to CERN and conferences.</div><div><br></div><div>Applications received before 25th December will be given the highest consideration.</div>",
+      "regions": [
+        "Europe"
+      ],
+      "ranks": [
+        "PHD"
+      ],
+      "arxiv_categories": [
+        "hep-ex",
+        "quant-ph"
+      ],
+      "experiments": [],
+      "urls": [],
+      "contact_email": null,
+      "created": "2026-12-12T10:11:41.862750+00:00",
+      "updated": "2026-12-14T07:18:33.673882+00:00",
+      "addedAt": "2026-12-14T08:07:23.194Z",
+      "isNew": true
+    },
+    {
+      "id": "3240801",
+      "title": "Postdoctoral Position in Experimental High Energy Physics of LHCb",
+      "institution": "Peking U., Beijing",
+      "deadline": "2027-01-15",
+      "description": "<div>The LHCb group at Peking University (PKU) invites applications for a postdoctoral research position in experimental high-energy physics. Peking University is one of China’s most prestigious and internationally renowned universities, consistently ranked among the top 20 globally. Its world-class research environment and extensive international network provide an exceptional base for frontier research and global collaboration.</div><div><br></div><div>The PKU LHCb group joined the LHCb experiment in 2019 and has a strong interest in CP violation and spectroscopy of heavy-flavor hadrons. Recent highlights include the first observation of CP violation in baryon decays and significant contributions to the study of doubly charmed baryons. The group is also active in detector calibration, software development, and R&amp;D for the LHCb upgrade, in particular the PicoCal electromagnetic calorimeter for the LHCb Upgrade II in the HL-LHC era.</div><div><br></div><div>The successful candidate is expected to play a leading role in LHCb physics analyses, particularly on CP violation in charmless beauty decays; contribute to LHCb detector and software projects, including the PicoCal upgrade; supervise PhD and undergraduate students in the group; and actively strengthen the group’s international collaboration with LHCb institutions in Europe and worldwide. The position offers substantial scope for leadership in a young and growing group and for collaboration with international partners.</div><div><br></div><div>Applicants should have, or be about to receive, a Ph.D. in particle physics or a closely related field. A strong record in high-energy physics data analysis and software is essential, including proficiency in C++, Python, and ROOT. Experience with machine learning and with LHCb or another collider experiment is an advantage. The candidate should have a strong commitment to international collaboration and be able to work effectively in a diverse international team, and to communicate research clearly in English. Applicants of all nationalities are welcome; knowledge of Chinese is not required.</div><div><br></div><div>The position is based in Beijing, with the possibility of short-term visits to CERN. The initial appointment is for two years, with the possibility of renewal subject to performance and funding. Salary and benefits follow Peking University’s postdoctoral policies. The candidate is encouraged to apply for the PKU Boya Postdoctoral Fellowship and national postdoctoral funding programs.</div><div><br></div><div><strong>Application</strong></div><div>To apply, please compile the following documents into a single PDF file and email it to Prof. Yanxi Zhang (<strong><a href=\"mailto:yanxi.zhang@cern.ch\">yanxi.zhang@cern.ch</a></strong>), using the subject line “<strong>PKU LHCb Postdoc Application – [Your Name]</strong>”:</div><ol><li>A cover letter outlining your research interests, relevant experience, and preferred start date;</li><li>Your curriculum vitae;</li><li>A list of your main publications, with a clear description of your personal contributions.</li></ol><div>Please also arrange for three reference letters to be sent directly by the referees to the same address.</div><div>To ensure your application is considered in the first review cycle, please submit all the above documents by <strong>January 15, 2027</strong>.</div><div>The preferred start date is early 2027, but is flexible. </div><div><br></div><div>Peking University is committed to diversity and inclusion; applications from all qualified candidates are welcome.</div>",
+      "regions": [
+        "Asia"
+      ],
+      "ranks": [
+        "POSTDOC"
+      ],
+      "arxiv_categories": [
+        "hep-ex"
+      ],
+      "experiments": [
+        "CERN-LHC-LHCb"
+      ],
+      "urls": [],
+      "contact_email": null,
+      "created": "2026-12-11T03:46:30.014886+00:00",
+      "updated": "2026-12-12T09:44:38.028943+00:00",
+      "addedAt": "2026-12-14T08:07:23.194Z",
+      "isNew": true
+    },
+    {
+      "id": "3241191",
+      "title": "Academy Scientist (f/m/x) in the CMS Group - CMS Tracking and AI-Assisted Detector Design",
+      "institution": "Marietta Blau Inst., Vienna",
+      "deadline": "2027-01-31",
+      "description": "<div>The CMS group at the <strong>Marietta Blau Institute for Particle Physics in Vienna</strong> invites applications for an academy scientist position in silicon tracking detectors, reconstruction and detector performance. The successful candidate will develop an independent research programme and take a leading role in CMS Tracker activities for the HL-LHC. The <strong>initial appointment is for five years, with an option for tenure assessment</strong>.</div><div>Beyond the CMS activities covered by the formal advertisement, there is also scope to explore AI-assisted detector design and optimisation for future collider experiments such as the FCC.</div><div>We welcome candidates with relevant detector, tracking or reconstruction experience from any particle physics experiment; AI/ML experience would be advantageous.</div><div><br></div><div>For further details and application instructions, see the <a href=\"https://oeawnr.onlyfy.jobs/en/job/rp6ywzje\">official advertisement</a>.</div>",
+      "regions": [
+        "Europe"
+      ],
+      "ranks": [
+        "JUNIOR",
+        "SENIOR"
+      ],
+      "arxiv_categories": [
+        "hep-ex",
+        "physics.ins-det"
+      ],
+      "experiments": [
+        "CERN-LHC-CMS",
+        "CERN-FCC"
+      ],
+      "urls": [
+        "https://oeawnr.onlyfy.jobs/en/job/rp6ywzje"
+      ],
+      "contact_email": null,
+      "created": "2026-12-11T08:31:27.325975+00:00",
+      "updated": "2026-12-11T20:28:56.585854+00:00",
+      "addedAt": "2026-12-14T08:07:23.194Z",
+      "isNew": true
+    },
+    {
+      "id": "3241206",
+      "title": "Systems Engineer",
+      "institution": "Barcelona, IFAE",
+      "deadline": "2027-01-31",
+      "description": "<div><strong>Systems Engineer </strong></div><div><strong>Institut de Física d’Altes Energies (IFAE)</strong>, Barcelona</div><div><br></div><div><strong>About IFAE</strong></div><div>IFAE is a leading research centre in experimental and theoretical particle physics, astroparticle physics, cosmology and gravitational-wave science, located on the UAB campus in Bellaterra (Barcelona). The Institute takes part in major international projects, including ATLAS, CTAO, Hyper-Kamiokande, LIGO/Virgo and the Einstein Telescope, among others, and develops advanced instrumentation in its own laboratories and technical facilities.</div><div>IFAE:<a href=\"http://www.ifae.es\"> www.ifae.es</a></div><div>ET-COMPASS:<a href=\"https://cordis.europa.eu/project/id/101292376\"> https://cordis.europa.eu/project/id/101292376</a></div><div><br></div><div><strong>The position</strong></div><div>IFAE is seeking a systems engineer with strong project management skills to join its team in the European project ET-COMPASS, the reference EU project for the preparation of the Einstein Telescope (ET). The successful candidate will work with other institutions in Europe on the development of the rules and procedures of the Einstein Telescope Organisation (ETO) for preparing ET project cost and the associated risk assessments for the development of the contingency strategy . These assessments are essential to provide solid baselines for a proper comparison of the candidate sites to host the ET infrastructure.</div><div><br></div><div>The work will take place within the IFAE team, which maintains a strong presence in the ETO governing structure, and will be carried out in close collaboration with the host consortia, the technical teams and ETO. The successful candidate will be responsible for the ET-COMPASS tasks assigned to IFAE and will report directly to the IFAE PI within ET-COMPASS and to the head of the ETO Project Office. The position will be based in Barcelona, and an almost continuous presence at the IFAE laboratory is expected. Short trips to other European institutions are foreseen as part of the work.</div><div><br></div><div><strong>Main responsibilities</strong></div><div>The candidate will contribute to establishing a harmonised methodology for project cost estimation and risk-informed financial planning across the ET project. This includes consolidating the cost inputs from the host consortia and technical teams, responsible for the technical and civil infrastructures, into a coherent framework that supports consistent, transparent and realistic cost assessments for the full project.</div><div>The candidate will survey ongoing cost estimates and methodologies, develop guidelines to integrate them into a preliminary cost management plan based on a Project Breakdown Structure (PBS), will participate in in the correct definition of the interfaces between the various systems, their breakdown for costing purposes and define processes to translate technical and civil engineering estimates into a unified financial picture.</div><div>Risk analysis is embedded throughout the task. The candidate will help train stakeholders to identify, assess and prioritise risks which mitigation measures have an impact on costs, contribute to maintain the ET Risk Register, and use the results to inform contingency planning and mitigation. The aim is to provide reliable, harmonised cost data that supports budget stability and informed decision-making during the preparatory phase and the early implementation phase of ET.</div><div><br></div><div><strong>Required profile</strong></div><div>Candidates must hold a university degree in Engineering (Master’s level or equivalent), preferably in systems, civil, mechanical, electronic or industrial engineering, or in physics with a strong engineering orientation. They should have proven experience in systems engineering and project management, including work based on breakdown structures, cost estimation, budgeting and risk management, ideally in large and complex technical projects.</div><div>Good analytical and organisational skills, clear written and oral communication, and the ability to work with engineers, scientists, administrators and international partners are essential. Fluent English is required.</div><div><br></div><div><strong>Desirable</strong></div><div>Experience in large research infrastructures, particle physics, astroparticle physics or gravitational-wave projects will be valued, as will experience with civil engineering or underground infrastructure projects. Familiarity with project management standards, risk register tools and EU-funded projects is also an advantage.</div><div><br></div><div><strong>We offer</strong></div><div>We offer a two-year position (with the possibility of an extension for one additional year) in a dynamic and international research environment, working on a project of strategic importance for European science. The role provides direct involvement in the governance and preparation of the Einstein Telescope, and a competitive salary in line with the candidate’s experience. The position is available from January 2027.</div><div><br></div><div><strong>How to apply</strong></div><div>Please send a curriculum vitae, a cover letter describing your experience and motivation, and the names and contact details of three referees to Mario Martínez (mmp@ifae.es) by [31/01/2027], quoting the reference IFAE-ET-COMPASS.</div><div>IFAE is an equal opportunity employer and encourages applications from all qualified candidates, regardless of gender, origin, age or personal circumstances. Applications will be treated confidentially.</div>",
+      "regions": [
+        "Europe"
+      ],
+      "ranks": [
+        "OTHER"
+      ],
+      "arxiv_categories": [
+        "hep-ex",
+        "physics",
+        "physics.ins-det"
+      ],
+      "experiments": [
+        "ET"
+      ],
+      "urls": [
+        "https://www.ifae.es/careers/jobs/2026/12/systems-engineer-at-ifae/"
+      ],
+      "contact_email": null,
+      "created": "2026-12-11T13:24:38.577941+00:00",
+      "updated": "2026-12-11T17:58:32.525753+00:00",
+      "addedAt": "2026-12-14T08:07:23.194Z",
+      "isNew": true
+    },
+    {
+      "id": "3240799",
+      "title": "Postdoctoral Fellow in AI Agents for Neutrino Mass Ordering at JUNO",
+      "institution": "Beijing, Inst. High Energy Phys.",
+      "deadline": "2027-01-07",
+      "description": "<div>Is the third neutrino mass state the lightest or the heaviest? The answer would narrow the possibilities for how neutrinos acquire mass. The Jiangmen Underground Neutrino Observatory (JUNO), one of the world’s leading neutrino experiments, is tackling this question by measuring subtle oscillation patterns in the energy spectrum of reactor antineutrinos.</div><div><br></div><div>At the Institute of High Energy Physics, Chinese Academy of Sciences, in Beijing, our group is developing Dr. Sai-JUNO, an AI agent system for physics analysis. We invite a postdoctoral fellow to help answer a question at the frontier of AI for science: when an agent tackles an open research problem, what evidence would convince a physicist that its conclusion is sound?</div><div><br></div><div>JUNO’s mass-ordering analysis gives you a place to work out that answer alongside the physicists making the measurement. Suppose an agent fits the spectrum and finds a preference for one ordering. Can it identify which features drive that preference, test whether it survives uncertainties in the detector’s energy response, and recognize when the data are inconclusive? You will have the opportunity to turn questions like these into benchmarks and to build the agents they evaluate. Speed and energy resolution are familiar measures of performance. Here, the benchmark must capture something harder: whether the scientific claim holds up when another physicist challenges it.</div><div><br></div><div>We welcome applicants with experience in either particle physics data analysis or developing AI agents for scientific research. The position is available immediately. For application inquiries, please contact Xuefeng Ding at dingxf@ihep.ac.cn.</div>",
+      "regions": [
+        "Asia"
+      ],
+      "ranks": [
+        "POSTDOC"
+      ],
+      "arxiv_categories": [
+        "hep-ex"
+      ],
+      "experiments": [],
+      "urls": [],
+      "contact_email": null,
+      "created": "2026-12-11T02:52:06.988455+00:00",
+      "updated": "2026-12-11T17:51:20.598251+00:00",
+      "addedAt": "2026-12-14T08:07:23.194Z",
+      "isNew": true
+    },
+    {
       "id": "3239392",
       "title": "Data Scientist, remote AI evaluation contract",
       "institution": "micro1",
@@ -15115,6 +15246,6 @@
       "isNew": false
     }
   ],
-  "lastUpdated": "2026-12-11T08:06:13.275Z",
-  "totalJobs": 562
+  "lastUpdated": "2026-12-14T08:07:23.197Z",
+  "totalJobs": 567
 }
