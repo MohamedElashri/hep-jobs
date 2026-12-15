@@ -1,6 +1,32 @@
 {
   "jobs": [
     {
+      "id": "3241795",
+      "title": "Constrain nuclear structure with exclusive vector meson photoproduction in ultraperipheral AA collisions at LHCb",
+      "institution": "IJCLab, Orsay",
+      "deadline": "2027-04-30",
+      "description": "<div>DOCTORAL POSITION - YEAR (Oct. 2027 - Oct. 2030)</div><div>LHCb group IJCLab Orsay (CNRS/IN2P3, Université Paris-Saclay)</div><div><strong>Review of applications will begin immediately, deadline for application 30/04/2027 </strong></div><div><br></div><div><strong>Thesis title :</strong> Constrain nuclear structure with exclusive vector meson photoproduction in ultraperipheral AA collisions at LHCb</div><div><br></div><div><strong>Job description : </strong>We invite applications for a highly motivated doctoral researcher for a 3-year duration to work on data analysis with LHCb in fixed-target and collider mode. The candidate will work on the analysis of the PbNe, PbAr, OO and NeNe data already collected during Run 3, with primary focus on light vector meson photoproduction in ultra-peripheral collisions (UPC). The candidate will also participate in the preparation for the Run 4 data taking and will improve the trigger lines and software selections for UPC physics.</div><div>The researcher will be based in the LHCb group of the IJCLab (CNRS/IN2P3), Orsay, France, located on the Paris Saclay University campus. Frequent travels to CERN are expected. The candidate is encouraged to participate in service tasks for the ion and fixed target WG of LHCb. The position is funded upon the success of the candidate to get a doctoral grant from the PHENIICS doctoral school (file review + jury interview).</div><div><br></div><div><strong>Description of the thesis : </strong>The LHCb detector offers a unique capability at the LHC, to perform ion collisions both at centre-of-mass energies ranging from approximately 70 to 115 GeV (in fixed-target mode, thanks to the SMOG2 system [1]) and at energies of several TeV (in collider mode). In fixed-target mode, the Lorentz boost between the nucleon-nucleon centre-of-mass frame and the laboratory frame allows the LHCb detector to cover the central-to-backward rapidity regions in the centre-of-mass frame. It therefore provides the opportunity to investigate nuclear structure in the large Bjorken-<em>x</em> region, in a complementary way to the small-<em>x</em> region explored in collider mode.</div><div>This PhD project will focus on the analysis of data collected by LHCb during LHC Run 3, both in fixed-target mode (PbNe, PbAr) and in collider mode with light-ion systems (OO, NeNe). The main objective will be to measure the coherent and incoherent photoproduction cross sections of light vector mesons in ultra-peripheral (UPC) nucleus-nucleus collisions, with a particular emphasis on the φ meson. In UPC, the nuclei pass each other at impact parameters larger than the sum of their radii, strongly suppressing hadronic interactions and allowing photon-nucleus interactions to be studied. Measuring φ meson photoproduction in different Bjorken-<em>x</em> regimes will provide access to the gluon distributions inside the nucleus through Pomeron exchanges. It will also allow the exploration of kinematic regions where quark contributions become increasingly important, notably through Reggeon exchanges. Furthermore, owing to its intermediate mass between those of the ρ and J/ψ mesons, the φ will probe nuclear structure at intermediate spatial resolution scales, determined by the transverse size of the quark-antiquark dipoles involved in the photoproduction process. Comparing the photoproduction cross sections of these three vector mesons will thus provide insight into nuclear structure at different scales and allow for the exploration of the transition between the non-perturbative and perturbative regimes of Quantum Chromodynamics (QCD).</div><div>In particular, several theoretical studies have shown that the dependence of vector-meson photoproduction cross sections on the momentum transferred in the collision is sensitive to the spatial distribution of nuclear matter [2,3]. The measurements proposed in this PhD project will provide an opportunity to investigate over a broad range of collision energies, the nuclear structure of Neon, whose nuclear density exhibits a characteristic bowling-pin-like deformation. In parallel, the study of Oxygen collisions at high energy will offer the possibility to probe potential nucleon-nucleon correlations associated with α-cluster configurations, i.e. substructures each consisting of four nucleons. Comparing measurements performed with Neon and Oxygen nuclei will thus make it possible to investigate the influence of nuclear geometry and nucleon-nucleon correlations on photoproduction mechanisms.</div><div>The PhD student will measure the φ meson photoproduction cross sections in its K+K- decay channel for the PbNe, PbAr, OO and NeNe collision systems. These measurements may be complemented, if necessary, by studies of the ρ meson photoproduction in selected collision systems. The student will also contribute to the validation of the STARlight Monte Carlo generator [4] within the LHCb software framework, particularly for fixed-target collisions. They will work in close collaboration with theorists to benefit from the latest <em>ab initio</em> nuclear structure calculations for Neon and Oxygen nuclei, and to compare the experimental measurements with theoretical predictions. Finally, they will contribute to the optimization of UPC-specific trigger strategies for the preparation of LHC Run 4.</div><div>[1] P. Di Nezza et al., The SMOG2 project, CERN-PBC-Notes-2018-007</div><div>[2] J. Cepila et al., <a href=\"https://arxiv.org/abs/2509.11359\">Phys. Rev. C. 113 (2026) 2, 025202</a></div><div>[3] H. Mäntysaari et al., <a href=\"https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.131.062301\">Phys. Rev. Lett. 131 (2023) 062301</a></div><div>[4] <a href=\"https://starlight.hepforge.org/\">https://starlight.hepforge.org/</a></div><div><br></div><div><strong>DESCRIPTION OF THE GROUP</strong></div><div>The LHCb IJCLab group is composed of 6 permanent researchers, 1 emeritus, 3 postdocs and 6 PhD students. The team is involved in CP violation studies in B decays, in indirect searches for effects beyond the standard model, and in heavy flavor production studies in proton-proton and proton-lead collisions for QCD precision tests. The group was in charge of the design and production of the Front-End boards and Control boards for the Electromagnetic and hadronic calorimeters of the LHCb Upgrade 1 Phase. The group had also the responsibility to build, install, commission and now operate the PLUME detector installed in 2021. The LHCb IJCLab group has played a leading role in the development of the LHCb heavy ion programme since 2015.</div><div><strong>The position is located in a sector under the protection of scientific and technical potential (PPST), and therefore requires, in accordance with the regulations, that your arrival is authorized by the competent authority of the MESR.</strong></div><div><br></div><div><strong>EXPECTED PROFILE</strong></div><div>Applicants are expected to hold a master degree in subatomic physics or in a related field. Good programming and computational skills are required (C++, Python, ROOT). In particular, experience in data analysis and simulation, in a large experimental collaboration, will be considered a plus. The eligible candidate should be able to communicate at a scientific level in English. <strong>It is strongly recommended to perform the master 2 internship within the group, prior to the thesis</strong>. The University of Paris-Saclay is an equal opportunity/affirmative action employer.</div><div>The appointment is for three years. Monthly gross salary is €2300. It corresponds to a net salary before income tax of about €1850. <strong>Review of applications will begin immediately and will continue until the position is filled. </strong></div><div><br></div><div><strong>APPLICATION: </strong></div><div>The application includes :</div><ul><li><strong>A detailed CV (without breaks in dates) including among others previous internship experiences</strong></li><li><strong>Marks from the M1 degree, and any already existing marks from the M2 degree</strong></li><li><strong>A cover letter (1 page maximum) </strong></li><li><strong>A recommendation letter from previous internship supervisor (to be sent directly to the email addresses below)</strong></li></ul><div>The application has to be sent to Laure Massacrier (<a href=\"mailto:laure.massacrier@ijclab.in2p3.fr\">laure.massacrier@ijclab.in2p3.fr</a>) and Federica Fabiano (<a href=\"mailto:federica.fabiano@ijclab.in2p3.fr\">federica.fabiano@ijclab.in2p3.fr</a>), and will also need to be posted online on the ADUM website:</div><div><a href=\"https://adum.fr/as/ed/voirproposition.pl?site=adumR&amp;matricule_prop=77992#version\">https://adum.fr/as/ed/voirproposition.pl?site=adumR&amp;matricule_prop=77992#version</a></div><div>For further information on the position and the doctoral school competition for grant attribution, please contact Laure Massacrier at the above email address</div><div><br></div><div><strong>LABORATORIES INVOLVED</strong></div><div><a href=\"https://www.ijclab.in2p3.fr/\">Laboratoire de Physique des 2 infinis Irène Joliot-Curie (IJCLab)</a> CNRS/IN2P3</div><div>15, Rue G. Clemenceau</div><div>91405 ORSAY cedex (FRANCE)</div>",
+      "regions": [
+        "Europe"
+      ],
+      "ranks": [
+        "PHD"
+      ],
+      "arxiv_categories": [
+        "hep-ex",
+        "nucl-ex"
+      ],
+      "experiments": [
+        "CERN-LHC-LHCb"
+      ],
+      "urls": [],
+      "contact_email": null,
+      "created": "2026-12-14T13:42:28.168364+00:00",
+      "updated": "2026-12-14T15:55:52.434174+00:00",
+      "addedAt": "2026-12-15T08:06:58.205Z",
+      "isNew": true
+    },
+    {
       "id": "3241354",
       "title": "PhD positions in LHCb",
       "institution": "Eotvos U., Dept. Atomic Phys.",
@@ -22,7 +48,7 @@
       "created": "2026-12-12T10:11:41.862750+00:00",
       "updated": "2026-12-14T07:18:33.673882+00:00",
       "addedAt": "2026-12-14T08:07:23.194Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3240801",
@@ -47,7 +73,7 @@
       "created": "2026-12-11T03:46:30.014886+00:00",
       "updated": "2026-12-12T09:44:38.028943+00:00",
       "addedAt": "2026-12-14T08:07:23.194Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3241191",
@@ -77,7 +103,7 @@
       "created": "2026-12-11T08:31:27.325975+00:00",
       "updated": "2026-12-11T20:28:56.585854+00:00",
       "addedAt": "2026-12-14T08:07:23.194Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3241206",
@@ -106,7 +132,7 @@
       "created": "2026-12-11T13:24:38.577941+00:00",
       "updated": "2026-12-11T17:58:32.525753+00:00",
       "addedAt": "2026-12-14T08:07:23.194Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3240799",
@@ -129,7 +155,7 @@
       "created": "2026-12-11T02:52:06.988455+00:00",
       "updated": "2026-12-11T17:51:20.598251+00:00",
       "addedAt": "2026-12-14T08:07:23.194Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3239392",
@@ -15246,6 +15272,6 @@
       "isNew": false
     }
   ],
-  "lastUpdated": "2026-12-14T08:07:23.197Z",
-  "totalJobs": 567
+  "lastUpdated": "2026-12-15T08:06:58.208Z",
+  "totalJobs": 568
 }
