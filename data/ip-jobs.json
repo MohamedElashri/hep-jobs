@@ -1,6 +1,32 @@
 {
   "jobs": [
     {
+      "id": "3243377",
+      "title": "Research Associate in Experimental Particle and Astroparticle Physics",
+      "institution": "King's Coll. London (main)",
+      "deadline": "2027-01-24",
+      "description": "<div><strong>Business unit:</strong> Natural, Mathematical &amp; Engineering Sci. <strong>Department:</strong> Physics.</div><div><strong>Location: </strong>Strand Campus (London)</div><div><strong>Salary:</strong> £46,004 - £49,652 per annum, including London Weighting Allowance.</div><div><br></div><div><strong>About us</strong></div><div>This post is based in the Experimental Particle and Astroparticle Physics (EPAP) group in the Department of Physics at King’s College London, at the Strand Campus in central London. Led by Professor Francesca Di Lodovico, the group aims to address some of the major open questions in our understanding of matter through the study of the nature of fundamental particles, designing experiments and methods that probe them in new and sophisticated ways. Its research spans neutrino properties and interactions, matter–antimatter asymmetry in the Universe, solar, supernova and high-energy astrophysical neutrinos, dark matter and other physics beyond the Standard Model.</div><div>EPAP is a growing group whose members make key contributions to major international experiments. In neutrino physics, these include the T2K, Super-Kamiokande and Hyper-Kamiokande experiments in Japan, SNO+ in Canada, the IceCube Neutrino Observatory at the South Pole and its planned successor IceCube-Gen2, and the LiquidO opaque scintillator programme, including the CLOUD reactor antineutrino experiment in France. In dark matter and rare-event searches, the group works on the LUX-ZEPLIN (LZ) experiment, the next-generation XLZD observatory and LEGEND. Alongside physics analysis, group members develop detector hardware, data acquisition, calibration and simulation, and increasingly use machine learning and AI, from lowering detection thresholds in dark matter searches to reconstructing events in new types of neutrino detector.</div><div>This post is part of a new research team within EPAP, led by Dr Thiago Sogo Bezerra, working at the interface of experimental neutrino physics and artificial intelligence. You can find out more about the group at <a href=\"https://www.kcl.ac.uk/research/experimental-particle-astroparticle-physics\">www.kcl.ac.uk/research/experimental-particle-astroparticle-physics</a>.</div><div><br></div><div><strong>About the role</strong></div><div>We are seeking a Research Associate to join a new research team in the Experimental Particle and Astroparticle Physics group of the Department of Physics, working on the project “AI-Driven Precision Measurements and Applications in Neutrino Physics”. The post is funded by UK Research and Innovation through a Turing AI Pioneer Interdisciplinary Fellowship held by Dr Thiago Sogo Bezerra, and offers an exciting opportunity to work at the interface of experimental particle physics and artificial intelligence (AI).</div><div>The project combines a new detector technology, known as LiquidO, with bespoke AI methods. In our LiquidO approach, opaque scintillators trap light close to where a particle interacts, so each event is recorded as an image-like pattern that is ideally suited to modern machine learning. The project is centred on CLOUD, an international experiment that will place a 10-tonne opaque scintillator detector at ground level, about 35 metres from a nuclear reactor in Chooz, France, with construction to start in 2027. The aims are to make precision measurements of the antineutrinos emitted by nuclear reactors and to demonstrate real-time reactor monitoring without the need for an underground laboratory, with applications in nuclear safety and international safeguards.</div><div>You will lead the development of a machine-learning-based trigger: AI models running on dedicated electronics, such as field-programmable gate arrays, that select events of interest in real time and reduce the volume of data to be stored. You will design, commission and test this system on a prototype opaque scintillator detector, analyse the resulting data, and prepare the technical design for its implementation in CLOUD. You will also contribute to AI-based event reconstruction and particle identification, detector simulation and the first physics analyses of CLOUD data, publish and present your results, and help supervise students working on the project.</div><div>You will report to Dr Thiago Sogo Bezerra and work closely with AI researchers and colleagues across the CLOUD collaboration in the UK, Canada, France, Germany, Portugal and Spain. Some travel will be required, including to CLOUD sites in Portugal and France. We will support your career development through structured mentoring, training in AI and machine learning, and opportunities to take on visible roles within the collaboration.</div><div>Ensuring an inclusive and supportive working and learning environment is a key part of the Department of Physics’s equality and diversity strategy. We want new staff to embrace and support our efforts in this area.</div><div>King’s recognises that flexible working can support you in managing your professional and personal lives. Applications for flexible working are welcome from any King’s employee regardless of length of service. We are committed to agreeing to flexible working arrangements provided both the needs and objectives of the individual and university can be met.</div><div>We recognise that not all career journeys are linear. Gaps in a career will not influence shortlisting and hiring decisions.</div><div>This is a full-time post (35 hours per week), and you will be offered a fixed term contract for 2.5 years.</div><div>Applications are welcome from candidates who require a visa to work in the UK. This post is eligible for sponsorship under the Skilled Worker visa route.</div><div>Research staff at King’s are entitled to at least 10 days per year (pro-rata) for professional development. This entitlement, from the <a href=\"https://researcherdevelopmentconcordat.ac.uk/wp-content/uploads/2022/01/Researcher-Development-Concordat_Sept2019-1.pdf\">Concordat to Support the Career Development of Researchers</a>, applies to Postdocs, Research Assistants, Research and Teaching Technicians, Teaching Fellows and AEP equivalent up to and including grade 7. Visit the <a href=\"https://www.kcl.ac.uk/research/research-environment/professional-development/centre-for-research-staff-development\">Centre for Research Staff Development</a> for more information.</div><div><br></div><div><strong>About you</strong></div><div>To be successful in this role, we are looking for candidates to have the following skills and experience:</div><div><br></div><div><strong>Essential criteria</strong></div><div>1. PhD awarded in Physics or a closely related subject, or near completion*</div><div>2. Experience of working collaboratively in a research environment, demonstrated for example through co-authored work, project involvement or joint events</div><div>3. A record of high-quality research appropriate to career stage (such as publications, conference presentations or software), with clearly described personal contributions</div><div>4. Effective written and oral communication skills, including the ability to present complex technical work clearly to a range of audiences</div><div>5. Strong organisational skills, including the ability to work independently and to plan and prioritise work to meet deadlines</div><div><br></div><div><strong>Desirable criteria</strong></div><div>1. Hands-on experience with detector hardware, readout electronics or data acquisition systems, including laboratory testing or commissioning</div><div>2. Experience of developing and applying machine learning methods to scientific data, for example graph neural networks or other deep learning methods for irregular or image-like data</div><div>3. Experience of implementing algorithms or machine learning models on field-programmable gate arrays (FPGAs) or other real-time electronics</div><div>4. Programming skills in Python and/or C++, and experience of writing well-documented scientific software as part of a team</div><div>5. Experience with scintillator detectors, neutrino experiments or detector simulation software (such as Geant4)</div><div><br></div><div>Candidates are not expected to have experience in every desirable area; training in AI methods and detector hardware can be provided.</div>",
+      "regions": [
+        "Europe"
+      ],
+      "ranks": [
+        "POSTDOC"
+      ],
+      "arxiv_categories": [
+        "hep-ex",
+        "physics.ins-det"
+      ],
+      "experiments": [],
+      "urls": [
+        "https://www.kcl.ac.uk/jobs/165605-research-associate-in-experimental-particle-and-astroparticle-physics"
+      ],
+      "contact_email": null,
+      "created": "2026-12-16T15:03:16.560077+00:00",
+      "updated": "2026-12-16T15:58:03.553895+00:00",
+      "addedAt": "2026-12-17T08:05:18.381Z",
+      "isNew": true
+    },
+    {
       "id": "3242675",
       "title": "SJTU–Warwick Joint PhD Scholarships in Experimental Neutrino Physics – 2027 Entry",
       "institution": "Warwick U.",
@@ -23,7 +49,7 @@
       "created": "2026-12-15T22:08:47.851046+00:00",
       "updated": "2026-12-15T22:14:09.804474+00:00",
       "addedAt": "2026-12-16T08:06:47.393Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3241795",
@@ -15297,6 +15323,6 @@
       "isNew": false
     }
   ],
-  "lastUpdated": "2026-12-16T08:06:47.394Z",
-  "totalJobs": 569
+  "lastUpdated": "2026-12-17T08:05:18.382Z",
+  "totalJobs": 570
 }
