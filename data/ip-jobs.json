@@ -1,6 +1,60 @@
 {
   "jobs": [
     {
+      "id": "3246014",
+      "title": "Electronics Engineer in particle physics (f/m/d) (Pay Grade E10 TV-L)",
+      "institution": "U. Gottingen (main)",
+      "deadline": "2027-01-31",
+      "description": "<div><strong>Engineering Position in Particle Physics at the University of Göttingen</strong></div><div><br></div><div>There is one opening for a</div><div><br></div><div><strong>Electronics Engineer (f/m/d) (Pay Grade E10 TV-L)</strong></div><div><br></div><div>with 100% of the regular weekly working hours (at present 39,8 hours per week, permanent) to start immediately.</div><div><br></div><div>The research group is integrated into and actively involved in the Germany-wide BMFTR research initiative “ATLAS” and the collaborative project “Research Infrastructure – FIS” for the LHC upgrade.</div><div><br></div><div>Your responsibilities</div><ul><li>The Phase II upgrade of the ATLAS experiment’s pixel detector is currently in an advanced stage of production. The construction of pixel detector components—such as modules, cells, and longerons—has begun and will soon move into the integration phase. The Göttingen ATLAS group is active in the development of the readout system and conducts qualification tests for the pixel detector modules as part of the production phase, as well as testing them. In both cases, the development of and work with high-frequency-capable multilayer circuit boards—some of which are equipped with modern FPGA devices (Virtex 7 or newer)—is necessary. To this end, we are seeking a person who has expertise in the design of such circuit boards and can independently drive and oversee their testing.</li><li>Organizational involvement in courses, particularly the introductory physics lab, and the minor-track lab.</li><li>Technical support for the labs.</li></ul><div>Your Profile</div><ul><li>a completed university degree in electrical engineering <a href=\"http://B.Sc\">B.Sc</a> / Dipl.Ing. (FH)</li><li>Knowledge of electronics and experience in developing FPGA firmware</li><li>Software and programming skills</li><li>Relevant language skills in English, and preferably in German as well</li></ul><div>Applications with the usual documents should be sent by <strong>31 January 2027</strong> to:</div><div><br></div><div><strong>Prof. Dr. A. Quadt</strong></div><div><strong>II. Institute of Physics</strong></div><div><strong>Georg-August University Göttingen</strong></div><div><strong>Friedrich-Hund-Platz 1</strong></div><div><strong>37077 Göttingen, Germany</strong></div><div><strong>aquadt@uni<a href=\"http://-goettingen.de\">-goettingen.de</a></strong></div><div><br></div><div>For more information contact aquadt@uni<a href=\"http://-goettingen.de\">-goettingen.de</a>.</div><div><br></div><div>The University of Göttingen aims to increase the proportion of w omen in areas where women are underrepresented and therefore explicitly invites qualified women to apply. The University has set itself the goal of employing more severely disabled people. Applications from severely disabled persons will be given preference if they are equally qualified.</div><div><br></div><div>Notice:</div><div>We would like to point out that submitting an application constitutes consent under data protection law for us to process your applicant data. You can find more details on the legal basis and use of data in the <a href=\"https://www.uni-goettingen.de/de/document/download/e0b7459b97d917e68e3464b8683b4e73.pdf/DSGVO%20-%20Zusatz%202018_06_05.pdf\">information sheet on the General Data Protection Regulation (DSGVO)</a>.</div>",
+      "regions": [
+        "Europe"
+      ],
+      "ranks": [
+        "SENIOR"
+      ],
+      "arxiv_categories": [
+        "hep-ex"
+      ],
+      "experiments": [
+        "CERN-LHC-ATLAS"
+      ],
+      "urls": [
+        "https://www.uni-goettingen.de/de/644546.html?details=3448"
+      ],
+      "contact_email": null,
+      "created": "2026-12-21T14:16:00.658042+00:00",
+      "updated": "2026-12-21T23:03:51.757876+00:00",
+      "addedAt": "2026-12-22T08:05:18.947Z",
+      "isNew": true
+    },
+    {
+      "id": "3246013",
+      "title": "PhD opportunities in gravitational waves: ”la Caixa” INPhINIT Fellowships",
+      "institution": "Barcelona, IFAE",
+      "deadline": "2027-01-10",
+      "description": "<div><strong>PhD opportunities in gravitational waves at IFAE: ”la Caixa” INPhINIT Fellowships</strong></div><div><br></div><div>The Gravitational Wave group at IFAE (Barcelona) (<a href=\"http://www.ifae.es\">www.ifae.es</a>) welcomes applications from motivated candidates who wish to pursue a PhD with us through the ”la Caixa” Doctoral INPhINIT Fellowship programme.</div><div><br></div><div>Our group takes part in the LIGO-Virgo-KAGRA collaboration and in preparations for the Einstein Telescope, the next-generation European observatory.</div><div>Candidates will join an international research environment with opportunities in gravitational-wave science and technology.</div><div><br></div><div>The programme is open to researchers of any nationality and has two calls:</div><ul><li><strong>Incoming:</strong> deadline <strong>12 January 2027, 14:00</strong> (peninsular Spain time)</li><li><strong>Retaining:</strong> deadline <strong>2 March 2027, 14:00</strong> (peninsular Spain time)</li></ul><div>Eligibility conditions differ between the two calls, so please check the rules before applying.</div><div>Full details: <a href=\"https://lacaixafoundation.org/en/doctoral-inphinit-fellowships\">https://lacaixafoundation.org/en/doctoral-inphinit-fellowships</a></div><div><br></div><div>Interested candidates are encouraged to contact us as soon as possible, sending a CV, academic transcripts and a short statement of research interests to M. Martinez (<a href=\"mailto:mmp@ifae.es\">mmp@ifae.es</a>)</div>",
+      "regions": [
+        "Europe"
+      ],
+      "ranks": [
+        "PHD"
+      ],
+      "arxiv_categories": [
+        "hep-ex",
+        "gr-qc",
+        "physics"
+      ],
+      "experiments": [],
+      "urls": [
+        "https://lacaixafoundation.org/en/doctoral-inphinit-fellowships"
+      ],
+      "contact_email": null,
+      "created": "2026-12-21T14:14:51.937174+00:00",
+      "updated": "2026-12-21T23:03:00.439386+00:00",
+      "addedAt": "2026-12-22T08:05:18.947Z",
+      "isNew": true
+    },
+    {
       "id": "3244766",
       "title": "Research Associate in Particle Physics",
       "institution": "Imperial Coll., London",
@@ -23,7 +77,7 @@
       "created": "2026-12-18T11:06:34.741916+00:00",
       "updated": "2026-12-19T13:41:03.727887+00:00",
       "addedAt": "2026-12-21T08:06:14.448Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3244736",
@@ -51,7 +105,7 @@
       "created": "2026-12-18T10:19:36.407679+00:00",
       "updated": "2026-12-18T19:26:48.851188+00:00",
       "addedAt": "2026-12-21T08:06:14.448Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3244730",
@@ -78,7 +132,7 @@
       "created": "2026-12-18T09:13:28.363024+00:00",
       "updated": "2026-12-18T19:25:49.441730+00:00",
       "addedAt": "2026-12-21T08:06:14.448Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3244489",
@@ -106,7 +160,7 @@
       "created": "2026-12-18T02:21:22.625155+00:00",
       "updated": "2026-12-18T19:24:57.323721+00:00",
       "addedAt": "2026-12-21T08:06:14.448Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3243881",
@@ -136,7 +190,7 @@
       "created": "2026-12-17T11:12:08.512503+00:00",
       "updated": "2026-12-18T19:14:47.785779+00:00",
       "addedAt": "2026-12-21T08:06:14.448Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3243882",
@@ -165,7 +219,7 @@
       "created": "2026-12-17T11:16:05.142779+00:00",
       "updated": "2026-12-18T19:12:01.103723+00:00",
       "addedAt": "2026-12-21T08:06:14.448Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3243880",
@@ -196,7 +250,7 @@
       "created": "2026-12-17T11:09:01.933298+00:00",
       "updated": "2026-12-18T19:11:10.291654+00:00",
       "addedAt": "2026-12-21T08:06:14.448Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3243377",
@@ -15521,6 +15575,6 @@
       "isNew": false
     }
   ],
-  "lastUpdated": "2026-12-21T08:06:14.450Z",
-  "totalJobs": 577
+  "lastUpdated": "2026-12-22T08:05:18.948Z",
+  "totalJobs": 579
 }
