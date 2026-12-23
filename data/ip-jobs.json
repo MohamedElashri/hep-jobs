@@ -1,6 +1,146 @@
 {
   "jobs": [
     {
+      "id": "3246590",
+      "title": "Assistant Professor of Physics in Experimental Quantum Physics",
+      "institution": "NIU, DeKalb",
+      "deadline": "2027-01-30",
+      "description": "<div>Northern Illinois University (NIU) is seeking two tenure track faculty appointments in the field of Quantum Science and Technology (QST), one housed in the Department of Physics and the other in the Department of Electrical Engineering. This posting is for the position in the Department of Physics. For these positions, the University has a preference for individuals whose research will be enhanced by close collaboration with Fermilab, which the University would facilitate by seeking a joint appointment as an Associate Scientist at Fermilab immediately following the individual’s employment at the University.</div><div><br></div><div>We seek outstanding candidates whose research advances the development and application of quantum technologies, complements existing strengths at NIU and Fermilab, and offers opportunities for a closely integrated research program between the two institutions. Areas of interest include, but are not limited to:</div><ul><li>Superconducting quantum systems and devices, including superconducting qubits, quantum devices, cryogenic electronics, and quantum control and coherence</li><li>Quantum materials, including the development and characterization of materials for quantum technologies</li><li>Quantum sensing and measurement, including quantum detectors, precision measurement, and applications to particle physics and fundamental science</li><li>Quantum optics and photonics, including quantum communication and networking, light–matter interactions, and photonic quantum technologies</li></ul><div>The successful candidate will be expected to establish an independent, externally funded, cutting-edge experimental research program that leverages complementary expertise, infrastructure, and research opportunities at NIU and Fermilab. The position offers opportunities to build collaborative research programs across the two institutions and to engage in interdisciplinary initiatives in quantum science and technology. The candidate will contribute to undergraduate and graduate education, mentor students in frontier research, and participate in the broader development of quantum science and technology at NIU and Fermilab.</div><div><br></div><div>Essential Duties &amp; Responsibilities:</div><ul><li>Teach undergraduate and graduate-level courses</li><li>Engage undergraduate and graduate students in frontier physics research</li><li>Develop and maintain an externally funded research program that supports undergraduate and graduate students</li><li>Participate in shared governance through department, college, and university committees and other service assignments</li></ul><div>Required Qualifications:</div><ul><li>Doctoral degree in Physics or a closely related field</li><li>Candidates should demonstrate research experience in QST that significantly advances existing departmental expertise in this area</li></ul><div>Preferred Qualifications:</div><ul><li>Doctoral degree and Post-doctoral experience in QST</li><li>Experience in developing experimental systems, devices, instrumentation, or measurement techniques relevant to quantum science and technology</li><li>Demonstrated skills and preparation relevant to seeking external grant funding</li><li>Effective interpersonal communication skills and a commitment to working effectively in a collaborative, collegial, multicultural environment</li></ul><div>For full consideration, prospective applications should visit<strong><a href=\"https://employment.niu.edu/postings/99403\"> Assistant Professor of Physics in Experimental Quantum Physics</a></strong> to apply, and upload the following materials as part of their application by January 30, 2027:</div><ul><li>Cover letter (2 page limit, including discussion of how the applicant’s background, experience, and accomplishments align with the required and preferred qualifications)</li><li>Curriculum vitae (no page limit)</li><li>Research statement (4 page limit and should articulate current and proposed research topics, settings or application areas, and potential funding sources)</li><li>Teaching statement (2 page limit and should describe the applicant’s teaching philosophy as well as undergraduate and graduate teaching interests and experiences for both existing and future courses)</li><li>At least three letters of recommendation</li><li>Transcript confirming highest degree earned, unofficial (official required upon hire)</li></ul><div>Review of completed applications will commence on January 30th; however, applications will be accepted until the position is filled.</div><div><br></div><div>Questions may be sent to the chair of the search committee by emailing qstsearch@niu.edu</div>",
+      "regions": [
+        "North America"
+      ],
+      "ranks": [
+        "JUNIOR"
+      ],
+      "arxiv_categories": [
+        "cond-mat",
+        "hep-ex",
+        "physics.ins-det",
+        "quant-ph",
+        "physics.acc-ph",
+        "cs"
+      ],
+      "experiments": [],
+      "urls": [
+        "https://employment.niu.edu/hr/postings/99403"
+      ],
+      "contact_email": null,
+      "created": "2026-12-22T22:25:36.925971+00:00",
+      "updated": "2026-12-22T22:35:41.673789+00:00",
+      "addedAt": "2026-12-23T08:05:28.258Z",
+      "isNew": true
+    },
+    {
+      "id": "3246525",
+      "title": "Postdoctoral Position in Higgs Physics and Machine Learning with the ATLAS Experiment at the LHC",
+      "institution": "Barcelona, IFAE",
+      "deadline": "2027-03-31",
+      "description": "<div>The High Energy Physics Institute in Barcelona (IFAE-Barcelona) announces the opening of a Research Associate postdoctoral position to participate in its experimental particle physics programme using the ATLAS detector at CERN’s Large Hadron Collider (LHC). The <strong>two-year position</strong> is funded by the TRIP project, awarded under the Spanish “Europa Excelencia 2026” funding programme.</div><div><br></div><div>IFAE is one of Spain’s leading research centres conducting experimental and theoretical research at the frontier of fundamental physics, as well as developing cutting-edge detector technology. IFAE has been awarded the distinction of “Severo Ochoa” Centre of Excellence on three occasions (2012, 2016 and 2024).</div><div><br></div><div>The IFAE-ATLAS group has developed an ambitious and broad research programme that includes precision measurements of the top quark and the Higgs boson, searches for new phenomena beyond the Standard Model, and the development of innovative experimental techniques. The group is particularly active in the <strong>exploration of Higgs self-interactions through searches for multi-Higgs production</strong>, one of the emerging frontiers of the LHC physics programme.</div><div><br></div><div>The successful candidate will play a leading role in the <strong>development of novel machine-learning techniques</strong> aimed at substantially enhancing the sensitivity of searches for multi-Higgs production. The research will focus on advancing <strong>jet flavour identification, event reconstruction and signal-to-background discrimination</strong> in complex hadronic final states. These developments will be pursued in close connection with the group’s ongoing <strong>searches for triple-Higgs boson production in ATLAS</strong>, providing an exciting opportunity to translate methodological innovations into advances in our understanding of the Higgs sector. The techniques developed within the project are expected to have broad applicability across the LHC physics programme.</div><div><br></div><div>The successful candidate will work closely with PhD and Master’s students and is also expected to contribute to ATLAS combined performance activities, particularly in the area of flavour tagging.</div><div><br></div><div>Applicants should hold a <strong>PhD in Experimental Particle Physics</strong> and have <strong>experience in advanced machine-learning</strong> <strong>techniques</strong>. Previous experience in jet flavour tagging, event reconstruction or Higgs physics at the LHC would be particularly valuable. Preference will be given to candidates with less than three years of postdoctoral research experience.</div><div><br></div><div>Applications should be submitted to Prof. Aurelio Juste (<a href=\"mailto:juste@ifae.es\">juste@ifae.es</a>) and <a href=\"mailto:rrhh@ifae.es\">rrhh@ifae.es</a> stating the job reference (<a href=\"https://www.ifae.es/careers/jobs/2026/12/postdoctoral-research-position-in-higgs-physics-and-machine-learning-in-the-atlas-group-at-ifae/\">IFAE2026/52_ATLAS_1 Postdoc Junior</a>) as the subject of the message. The e-mail should include an up-to-date CV, a letter of interest and arrange for two letters of reference to be sent to the above e-mail addresses.</div><div><br></div><div><strong>Review of applications will begin on 15 January 2027 and will continue until the position is filled</strong>. The starting date is flexible, with preference for candidates available to start as soon as possible.</div><div><br></div><div>IFAE is an equal opportunity employer committed to diversity in the workplace, and we welcome applications from all qualified candidates. Women are particularly encouraged to apply. General information about IFAE is available at <a href=\"https://www.ifae.es\">https://www.ifae.es</a>.</div>",
+      "regions": [
+        "Europe"
+      ],
+      "ranks": [
+        "POSTDOC"
+      ],
+      "arxiv_categories": [
+        "hep-ex"
+      ],
+      "experiments": [
+        "CERN-LHC-ATLAS"
+      ],
+      "urls": [
+        "https://www.ifae.es/careers/jobs/2026/12/postdoctoral-research-position-in-higgs-physics-and-machine-learning-in-the-atlas-group-at-ifae/"
+      ],
+      "contact_email": null,
+      "created": "2026-12-22T09:56:09.691827+00:00",
+      "updated": "2026-12-22T17:29:17.103850+00:00",
+      "addedAt": "2026-12-23T08:05:28.258Z",
+      "isNew": true
+    },
+    {
+      "id": "3246524",
+      "title": "Development and implementation of algorithms for the analysis of LHCb experiment data on quantum computers.",
+      "institution": "INFN, Florence",
+      "deadline": "2027-01-06",
+      "description": "<div>The INFN Section of Florence invites applications for a research position (<em>Incarico di Ricerca</em>) focused on the development and implementation of quantum algorithms for data analysis in the LHCb experiment at CERN.</div><div><br></div><div>The successful candidate will contribute to research activities exploring the potential of quantum computing for high-energy physics, with particular emphasis on the development of quantum algorithms and their application to LHCb data analysis.</div><div><br></div><div>The main activities will include:</div><ul><li>Definition and development of quantum algorithms for the analysis of LHCb experimental data.</li><li>Design and implementation of quantum software using quantum computing frameworks such as Qiskit and PyQuil.</li><li>Execution and testing of quantum algorithms on real quantum computing hardware.</li><li>Performance evaluation and investigation of potential applications of quantum computing to high-energy physics.</li></ul><div>The research will provide an opportunity to work at the intersection of particle physics, quantum information and advanced computing, within the LHCb collaboration and the quantum computing research activities at INFN.</div><div><br></div><div>Further information about the position and application procedures is available at:</div><div><br></div><div><strong>Job announcement:</strong></div><div><a href=\"https://jobs.dsi.infn.it/dettagli_job.php?id=4794\">https://jobs.dsi.infn.it/dettagli_job.php?id=4794</a></div><div><strong>Online application:</strong></div><div><a href=\"https://reclutamento.dsi.infn.it/?GODIVA_AUTH_TOKEN=610b62a0-7fe2-4c77-b0a8-b88cdf7e7693#!bandi/INCARICHI\">https://reclutamento.dsi.infn.it/?GODIVA_AUTH_TOKEN=610b62a0-7fe2-4c77-b0a8-b88cdf7e7693#!bandi/INCARICHI</a></div>",
+      "regions": [
+        "Europe"
+      ],
+      "ranks": [
+        "POSTDOC",
+        "MASTER"
+      ],
+      "arxiv_categories": [
+        "hep-ex"
+      ],
+      "experiments": [
+        "CERN-LHC-LHCb"
+      ],
+      "urls": [
+        "https://jobs.dsi.infn.it/dettagli_job.php?id=4794"
+      ],
+      "contact_email": null,
+      "created": "2026-12-22T09:36:14.320540+00:00",
+      "updated": "2026-12-22T17:26:45.188985+00:00",
+      "addedAt": "2026-12-23T08:05:28.258Z",
+      "isNew": true
+    },
+    {
+      "id": "3246521",
+      "title": "Experimental Particle Physics - Doctoral INPhINIT Incoming Call 2026 'la Caixa' Fellowships",
+      "institution": "Barcelona, IFAE",
+      "deadline": "2027-01-12",
+      "description": "<div>The High Energy Physics Institute in Barcelona (IFAE-Barcelona) is offering PhD positions for talented Early-Stage Researchers within the framework of the Doctoral INPhINIT Incoming Call 2027 “la Caixa” fellowships, in the fields of Particle Physics, Astroparticles, Cosmology, Gravitational Waves, Quantum Computing and Instrumentation R&amp;D. In particular, in the context of Experimental Particle Physics, IFAE is offering the following project:</div><div><br></div><div><strong>“Searches for new phenomena with the ATLAS detector at the LHC”</strong></div><div><br></div><div>IFAE maintains a strong presence in the ATLAS experiment at CERN’s Large Hadron Collider (LHC), with major responsibilities on the upgrade of the TileCal hadronic calorimeter, the Trigger system, and the Pixel detector. The IFAE-ATLAS group has developed an exciting and broad research program that includes measurements of the top quark, the Higgs boson, multi-top quarks, multi-Higgs boson processes and searches for new phenomena beyond the Standard Model (e.g., dark matter, supersymmetry, vector-like quarks, leptoquarks, additional light or heavy Higgs bosons, etc).</div><div><br></div><div>The successful PhD candidate will join the IFAE-ATLAS group and will participate in first- class research with the ATLAS detector. He/she will play a leading role in physics analysis using the full Run 2 and Run 3 datasets, and participate in the upgrade of the ATLAS detector.</div><div><br></div><div>These are 4-year PhD positions. On top of a competitive salary, the position offers a dedicated budget for conferences, courses, research stays, etc. In addition, the IFAE offers additional funds to attend schools or international workshops related to the PhD research topics.</div><div><br></div><div><strong>Requirements:</strong></div><div>In order to be accepted, candidates must meet the following eligibility requirements (for more details see the <a href=\"https://lacaixafoundation.org/documents/d/la-caixa-foundation/doctoral-inphinit-incoming-2027-rules-participation-pdf\">Rules for participation</a>)</div><div><br></div><div><strong>Nationality:</strong></div><div>Young researchers of any nationality are eligible to apply for the Doctoral INPhINIT Incoming Fellowships Programme.</div><div><br></div><div><strong>Studies pursued:</strong></div><div>Applicants must hold a higher education degree that makes them eligible to enrol in a doctoral programme before starting at their host institutions.</div><div><br></div><div>The host university will verify, upon starting the admission process to the doctoral programme, that the studies taken up by the selected candidates make them eligible to enrol in an official doctoral programme in accordance with the regulations in force in Spain or Portugal. Should they be found not eligible after verification, the fellowship will be withdrawn. Candidates must not have been enrolled in a doctoral programme prior to the start of the fellowship.</div><div><br></div><div><strong>Language proficiency:</strong></div><div>Applicants must accredit their proficiency in the English language by submitting any of the accepted certificates. Under no circumstances will any other certificate be accepted, despite being issued by the same organisations and/or accredit equivalence with any of the accepted levels.</div><div><br></div><div><strong>Research experience:</strong></div><div>On the deadline for applications, applicants must still be within the first four years (full-time equivalent research experience) of their research careers.</div><div><br></div><div><strong>Mobility:</strong></div><div>Candidates cannot have resided or carried out their main activity (work, studies, etc.) in Spain for more than twelve months in the three years immediately prior to the deadline for applications. Short stays, such as holidays, spent in a country other than their country of usual residence (where they carried out their main activity), will be considered as time spent in their country of usual residence.</div><div><br></div><div>Complete applications: Only candidates whose applications meet all the requirements of the call may be accepted.</div><div><br></div><div><strong>Key dates:</strong></div><div>Deadline for submitting applications:</div><div><em>January 12th, 2027, at 2 pm Peninsular Spain</em></div><div><br></div><div>Communication of the shortlist results and arrangement of interviews:</div><div><em>April 9th, 2027</em></div><div><br></div><div>Selection interviews:</div><div><em>April 27th, 28th, and 29th, 2027</em></div><div><br></div><div>Communication of the final results:</div><div><em>May 13th, 2027</em></div><div><br></div><div>Access to the applications platform of “la Caixa” Foundation fellowships programme:</div><div><a href=\"https://fellowships.lacaixafoundation.org\">https://fellowships.lacaixafoundation.org</a></div><div><br></div><div><strong>Contact:</strong></div><div>Dr. Imma Riu (<a href=\"mailto:imma.riu@ifae.es\">imma.riu@ifae.es</a>) and Dr. Tamara Vázquez (<a href=\"mailto:tvazquez@ifae.es\">tvazquez@ifae.es</a>)</div><div><br></div><div><strong>More information:</strong></div><div><a href=\"https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call\">https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call</a></div><div><br></div>",
+      "regions": [
+        "Europe"
+      ],
+      "ranks": [
+        "PHD"
+      ],
+      "arxiv_categories": [
+        "hep-ex"
+      ],
+      "experiments": [
+        "CERN-LHC-ATLAS"
+      ],
+      "urls": [],
+      "contact_email": null,
+      "created": "2026-12-22T08:51:49.825453+00:00",
+      "updated": "2026-12-22T17:16:22.346709+00:00",
+      "addedAt": "2026-12-23T08:05:28.258Z",
+      "isNew": true
+    },
+    {
+      "id": "3246527",
+      "title": "PhD position in cryogenic microwave engineering and observational cosmology",
+      "institution": "Iceland U.",
+      "deadline": "2027-02-12",
+      "description": "<div>Applications are open for a full time PhD student position in observational cosmology with a focus on the cosmic microwave background (CMB). The program will take place within the Physics Department at the University of Iceland. The position is funded for three years.The PhD student will work on aspects of the CMBeam project which combines microwave technologies, development of measurement techniques and data analysis for microwave telescopes. The research will be conducted in the context of existing CMB experiments that group members are participating in, including but not limited to the Taurus experiment and Simons Observatory.The student is expected to collaborate with other physicists, both at the University of Iceland, as well as other institutions across the world. The student will work under the guidance of Prof. Jon E. Gudmundsson.</div><div><br></div><div>Description on research group website: <a href=\"https://cmbeam.com/post/2026_phd_position/\">https://cmbeam.com/post/2026_phd_position/</a></div><div><br></div><div>Full advertisement text: <a href=\"https://english.hi.is/about-ui/working-ui/vacancies\">https://english.hi.is/about-ui/working-ui/vacancies</a></div><div><br></div><div>Application portal: <a href=\"https://radningarkerfi.orri.is/?s=48942\">https://radningarkerfi.orri.is/?s=48942</a></div>",
+      "regions": [
+        "Europe"
+      ],
+      "ranks": [
+        "PHD"
+      ],
+      "arxiv_categories": [
+        "astro-ph",
+        "hep-ex",
+        "physics"
+      ],
+      "experiments": [
+        "SO",
+        "Taurus"
+      ],
+      "urls": [
+        "https://english.hi.is/about-ui/working-ui/vacancies"
+      ],
+      "contact_email": null,
+      "created": "2026-12-22T10:28:11.557744+00:00",
+      "updated": "2026-12-22T17:09:49.478559+00:00",
+      "addedAt": "2026-12-23T08:05:28.258Z",
+      "isNew": true
+    },
+    {
       "id": "3246014",
       "title": "Electronics Engineer in particle physics (f/m/d) (Pay Grade E10 TV-L)",
       "institution": "U. Gottingen (main)",
@@ -25,7 +165,7 @@
       "created": "2026-12-21T14:16:00.658042+00:00",
       "updated": "2026-12-21T23:03:51.757876+00:00",
       "addedAt": "2026-12-22T08:05:18.947Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3246013",
@@ -52,7 +192,7 @@
       "created": "2026-12-21T14:14:51.937174+00:00",
       "updated": "2026-12-21T23:03:00.439386+00:00",
       "addedAt": "2026-12-22T08:05:18.947Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3244766",
@@ -15575,6 +15715,6 @@
       "isNew": false
     }
   ],
-  "lastUpdated": "2026-12-22T08:05:18.948Z",
-  "totalJobs": 579
+  "lastUpdated": "2026-12-23T08:05:28.260Z",
+  "totalJobs": 584
 }
