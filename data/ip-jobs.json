@@ -1,6 +1,31 @@
 {
   "jobs": [
     {
+      "id": "3247873",
+      "title": "Study of the ATLAS trigger for Long Lived Particle",
+      "institution": "Tel Aviv U.",
+      "deadline": "2027-05-31",
+      "description": "<div>The ATLAS group at Tel Aviv University invites applications for a postdoctoral research position on Level-1 calorimeter triggers for neutral long-lived particles (LLPs). The position is for two years.</div><div><br></div><div>The successful candidate will lead the development of trigger selections for LLPs that decay inside the ATLAS calorimeters. The work combines physics studies, machine learning and the design of algorithms that can run in L1 trigger firmware. The candidate will be based at TAU and will work within the ATLAS LLP and Trigger communities.</div><div>Scientific context</div><div><br></div><div>Many extensions of the Standard Model predict neutral particles that live long enough to travel metres before they decay. Examples include hidden-sector scalars produced in Higgs boson decays (H → SS). When such a particle decays inside the electromagnetic or hadronic calorimeter, it leaves a distinctive jet. The jet has no tracks, very little energy in the front calorimeter layers, a large hadronic-to-electromagnetic energy ratio, and energy that arrives late.</div><div><br></div><div>These signatures can only be studied if the events are recorded, and the first decision is taken by the Level-1 trigger. Current triggers rely on large transverse-energy thresholds. These work for heavy parents, but they lose most of the signal for light scalars, whose calorimeter deposits are softer than those of ordinary QCD jets.</div><div><br></div><div>Our recent emulation studies show that L1 can recover this signal using the longitudinal shape of the shower rather than its energy:</div><ul><li>the fraction of energy in the presampler and first EM layer, and the HAD/EM ratio, separate LLP decays from dijet background, for scalar masses from 35 to 150 GeV;</li><li>adding hadronic depth segmentation and timing, which are candidate inputs for the Phase-II upgrade, roughly doubles the efficiency for decays in the ECal;</li><li>a small convolutional neural network on depth-resolved tower images gives the best trigger across masses.</li></ul><div><br></div><div>The position will turn these results into a trigger strategy for ATLAS.</div><div>Research programme</div><div><br></div><div>The programme has four connected parts. The candidate will lead at least two of them and help shape the others.</div><ol><li><strong>Realistic trigger emulation.</strong> Move the current cluster-based emulation to the real L1 inputs (trigger towers and jFEX/gFEX objects in Run 3; the Phase-II Global Trigger inputs). Measure rates against a complete background, including low-pT jet slices, minimum bias and high pileup.</li><li><strong>Machine-learning selections.</strong> Develop and compare boosted decision trees, MLPs and CNNs on RoI images. Focus on selections that work for many LLP masses and lifetimes at once, and that do not rely on the energy scale.</li><li><strong>Firmware-ready algorithms.</strong> Reduce the best networks for FPGA deployment through quantisation-aware training, pruning and hls4ml. Assess latency and resource use against the L1 budget, together with the trigger hardware experts.</li><li><strong>Physics reach.</strong> Turn trigger efficiencies into sensitivity to H → SS and other benchmark models. Define the upgrade inputs (HAD depth, timing) that maximise the reach, as input to the Phase-II trigger design.</li></ol><div><br></div><div>The candidate is also expected to take part in an ATLAS LLP physics analysis that uses data recorded with these triggers.</div><div><br></div><div>Responsibilities</div><ul><li>Lead the LLP calorimeter-trigger studies and present them in the relevant ATLAS trigger, upgrade and exotics meetings.</li><li>Develop and maintain the trigger emulation and ML training software, in a form other group members can reuse.</li><li>Contribute to ATLAS operations or detector work, for example L1Calo or trigger on-call shifts, as required for ATLAS authorship.</li><li>Co-supervise PhD and MSc students working on the project.</li><li>Publish the results in ATLAS internal notes, public notes and peer-reviewed papers, and present them at international conferences.</li></ul><div><br></div><div>Qualifications</div><div><strong>Required</strong></div><ul><li>A PhD in experimental particle physics, or one to be completed before the start date.</li><li>Experience with collider data analysis, preferably at the LHC.</li><li>Good programming skills in Python and/or C++, and experience with the scientific Python stack or ROOT.</li><li>The ability to work independently and to communicate results clearly in English, in writing and in talks.</li></ul><div><strong>Desirable</strong></div><ul><li>Experience with trigger systems, calorimetry or detector upgrades.</li><li>Experience with machine learning for physics (PyTorch, Keras, BDTs), in particular on image-like detector data.</li><li>Familiarity with FPGA-oriented ML tools (hls4ml, QKeras, Brevitas) or firmware development.</li><li>Previous work on long-lived particle or other unconventional signatures.</li><li>Experience supervising students.</li></ul><div><br></div><div>What we offer and how to apply</div><div>We offer a competitive salary according to Tel Aviv University scales, travel funds for CERN stays and conferences, and access to computing resources, e.g. lxplus/EOS and local GPU nodes. The group works in ATLAS on the tau trigger and on the muon detectors.</div><div>Applications should include:</div><ul><li>a cover letter (at most two pages) describing your research interests and your fit to the project;</li><li>a CV with a list of publications;</li><li>the names and contact details of three referees, who will be asked to send letters directly.</li></ul><div><br></div><div>Send applications to Pr Yan Benhammou with the subject “LLP trigger postdoc”. Review of applications starts on 25/12/26 and continues until the position is filled. For informal enquiries, contact Pr Yan Benhammou.</div><div>TAU is an equal-opportunity employer and welcomes applications from all qualified candidates.</div>",
+      "regions": [
+        "Middle East"
+      ],
+      "ranks": [
+        "POSTDOC"
+      ],
+      "arxiv_categories": [
+        "hep-ex"
+      ],
+      "experiments": [
+        "CERN-LHC-ATLAS"
+      ],
+      "urls": [],
+      "contact_email": null,
+      "created": "2026-12-24T14:34:12.663058+00:00",
+      "updated": "2026-12-24T21:32:05.306549+00:00",
+      "addedAt": "2026-12-25T08:05:14.019Z",
+      "isNew": true
+    },
+    {
       "id": "3246592",
       "title": "Postdoctoral Research Associate",
       "institution": "Columbia U. (main)",
@@ -25,7 +50,7 @@
       "created": "2026-12-23T00:22:36.725167+00:00",
       "updated": "2026-12-23T16:56:53.596433+00:00",
       "addedAt": "2026-12-24T08:05:23.531Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3246590",
@@ -15742,6 +15767,6 @@
       "isNew": false
     }
   ],
-  "lastUpdated": "2026-12-24T08:05:23.532Z",
-  "totalJobs": 585
+  "lastUpdated": "2026-12-25T08:05:14.020Z",
+  "totalJobs": 586
 }
