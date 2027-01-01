@@ -1,6 +1,35 @@
 {
   "jobs": [
     {
+      "id": "3249633",
+      "title": "Development and Validation of Machine Learning Models for Anomaly Detection in Multichannel Power Supplies for the PRIME-PS Project",
+      "institution": "INFN, Pisa",
+      "deadline": "2027-01-29",
+      "description": "<div><strong>Development and Validation of Machine Learning Models for Anomaly Detection in Multichannel Power Supplies for the PRIME-PS Project</strong></div><div><br></div><div>The research will develop, train and experimentally validate machine learning models to detect anomalies in CAEN multichannel power supplies and support predictive maintenance. The work includes defining monitoring requirements and selecting and preparing historical data and electrical and environmental signals collected from the demonstrator. The models will be evaluated under realistic operating conditions by measuring their ability to detect anomalies, their false positive rate and their robustness to noise.</div><div><br></div><div><strong>Specific responsibilities within the project and functions to be performed:</strong></div><div>The researcher will be responsible for developing and validating machine learning models for anomaly detection within the University of Pisa research team. In collaboration with CAEN, the researcher will select and prepare data for model training and testing help define test cases, and analyse the results of experimental trials on the demonstrator. The researcher will also work with Mediaus to define data formats and computational requirements for running the models and will document the findings in the project’s technical reports.</div><div><br></div><div>The call is available at <a href=\"https://bandi.unipi.it/public/Bandi/Detail/7cff39df-51c0-4838-be22-b8a77a1c1d87\">https://bandi.unipi.it/public/Bandi/Detail/7cff39df-51c0-4838-be22-b8a77a1c1d87</a>, both in Italian and in English.</div><div><br></div><div>Applications are valid only if submitted through <a href=\"https://pica.cineca.it/unipi/\">https://pica.cineca.it/unipi/</a>, the reference (“codice”) to this call is <strong><a href=\"https://pica.cineca.it/unipi/cdr-fis2026-4/\">CDR_fis2026_4.</a></strong> <strong>The deadline for applications is January 29th, 1:00 p.m. CET</strong>.</div>",
+      "regions": [
+        "Europe"
+      ],
+      "ranks": [
+        "POSTDOC"
+      ],
+      "arxiv_categories": [
+        "hep-ex",
+        "physics",
+        "physics.ins-det"
+      ],
+      "experiments": [
+        "KEK-BF-BELLE-II"
+      ],
+      "urls": [
+        "https://bandi.unipi.it/public/Bandi/Detail/7cff39df-51c0-4838-be22-b8a77a1c1d87"
+      ],
+      "contact_email": null,
+      "created": "2026-12-31T17:36:05.928733+00:00",
+      "updated": "2026-12-31T18:16:38.168742+00:00",
+      "addedAt": "2027-01-01T08:05:28.551Z",
+      "isNew": true
+    },
+    {
       "id": "3248292",
       "title": "Research Associate for the Project “Detector Development for the CMS experiment”",
       "institution": "U. Hamburg (main)",
@@ -15819,6 +15848,6 @@
       "isNew": false
     }
   ],
-  "lastUpdated": "2026-12-31T08:05:27.422Z",
-  "totalJobs": 588
+  "lastUpdated": "2027-01-01T08:05:28.552Z",
+  "totalJobs": 589
 }
